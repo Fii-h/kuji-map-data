@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T14:34:06.374Z",
+  "updatedAt": "2026-12-05T08:58:09.142Z",
   "holidays": [
     "2008-01-01",
     "2008-01-14",
@@ -362,6 +362,5801 @@
     }
   ],
   "kuji": [
+    {
+      "id": "HAGAREN_2010-12-17",
+      "mainTitle": "鋼の錬金術師 FULLMETAL ALCHEMIST",
+      "subTitle": "",
+      "startDate": "2010-12-17",
+      "endDate": "2011-01-17",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/hagane",
+      "workTitle": "鋼の錬金術師",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "エドワード・エルリック フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約13cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "アルフォンス・エルリック フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ロイ・マスタングフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約14cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "グリード(リン)フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約13.5cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "シャオメイぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約12cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "グラス：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "グラス：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "グラス：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "ハンディノート&しおり：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約14.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "ハンディノート&しおり：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約14.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "ハンディノート&しおり：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約14.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "クリアファイル3枚セット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約30cm（A4サイズ）"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "クリアファイル3枚セット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約30cm（A4サイズ）"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "クリアファイル3枚セット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約30cm（A4サイズ）"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "ストラップ「鋼の錬金術師ＦＡ」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 2,
+          "productName": "ストラップ「鋼の錬金術師ＦＡ」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 3,
+          "productName": "ストラップ「鋼の錬金術師ＦＡ」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 4,
+          "productName": "ストラップ「鋼の錬金術師ＦＡ」：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約4.5cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "エルリック兄弟フィギュア スペシャルカラーver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "エドワード・エルリック/全高約13cm（本体部分）、アルフォンス・エルリック/全高約15cm（本体部分）"
+        }
+      ]
+    },
+    {
+      "id": "OPI_2010-12-12",
+      "mainTitle": "ハッピーバースデー　チョッパー",
+      "subTitle": "",
+      "startDate": "2010-12-12",
+      "endDate": "2011-01-12",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/cho-birth",
+      "workTitle": "ONE PIECE",
+      "series": "チョッパー コレクション",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ｼﾞｵﾗﾏﾌｨｷﾞｭｱ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ｱｰﾄｸｯｼｮﾝ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約45cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "帽子ﾎﾟｰﾁ&ﾐﾆﾌﾞﾗﾝｹｯﾄ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "帽子ポーチ全長約18cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ﾌｨｷﾞｭｱ付きｷｰﾎﾙﾀﾞｰ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "フィギュア部分 約4cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "ﾌｨｷﾞｭｱ付きｷｰﾎﾙﾀﾞｰ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "フィギュア部分 約4cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "ﾌｨｷﾞｭｱ付きｷｰﾎﾙﾀﾞｰ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "フィギュア部分 約4cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ﾛﾝｸﾞﾀｵﾙ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ﾛﾝｸﾞﾀｵﾙ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ﾛﾝｸﾞﾀｵﾙ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 5,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：⑤",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 6,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：⑥",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 7,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：⑦",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 8,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：⑧",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 9,
+          "productName": "ｸﾞﾗｽｺﾚｸｼｮﾝ：⑨",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全9種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "ﾁｬｰﾑ付きﾍﾟﾝ&ｽﾃｰｼｮﾅﾘｰｾｯﾄ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "ﾁｬｰﾑ付きﾍﾟﾝ&ｽﾃｰｼｮﾅﾘｰｾｯﾄ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "ﾁｬｰﾑ付きﾍﾟﾝ&ｽﾃｰｼｮﾅﾘｰｾｯﾄ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ジオラマフィギュア ～限定カラーver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全長約20cm"
+        }
+      ]
+    },
+    {
+      "id": "HARUHI_2010-12-05",
+      "mainTitle": "涼宮ハルヒの籤引",
+      "subTitle": "",
+      "startDate": "2010-12-05",
+      "endDate": "2011-01-05",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/haruhi",
+      "workTitle": "涼宮ハルヒシリーズ",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "涼宮ハルヒ 消失ver. プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約25cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "長門有希 消失ver. プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約23cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "朝比奈みくる 消失ver. プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約22cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "消失ver. きゅんキャラセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "消失ver. きゅんキャラセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "SOS団グッズ「溜息ver.」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "パンフノートA4サイズ"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "SOS団グッズ「溜息ver.」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "パンフノートA4サイズ"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "SOS団グッズ「溜息ver.」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "パンフノートA4サイズ"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ストラップ「笹の葉ラプソディver.」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ストラップ「笹の葉ラプソディver.」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ストラップ「笹の葉ラプソディver.」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "ストラップ「笹の葉ラプソディver.」：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 5,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：⑤",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 6,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：⑥",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 7,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：⑦",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 8,
+          "productName": "きゅんキャラ「エンドレスエイトver.」：⑧",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "長門有希 消失ver. スペシャルプレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全高約23cm"
+        }
+      ]
+    },
+    {
+      "id": "KEION_2010-11-17",
+      "mainTitle": "きゅんキャラわーるどSP けいおん！",
+      "subTitle": "",
+      "startDate": "2010-11-17",
+      "endDate": "2010-12-17",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/keion_kyun",
+      "workTitle": "けいおん！",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "でかきゅんキャラ「さわ子最終形態」",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約18cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "唯&紬セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "澪&律セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "梓&憂セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "さわ子&和セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ピンズセット「けいおん！」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ピンズセット「けいおん！」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ピンズセット「けいおん！」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "グラス「けいおん！」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "グラス「けいおん！」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "グラス「けいおん！」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "グラス「けいおん！」：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約12cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "ストラップ「けいおん！」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "ストラップ「けいおん！」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "ストラップ「けいおん！」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "ストラップ「けいおん！」：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 5,
+          "productName": "ストラップ「けいおん！」：⑤",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 6,
+          "productName": "ストラップ「けいおん！」：⑥",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "でかきゅんキャラ「さわ子最終形態」スペシャルver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全高約18cm"
+        }
+      ]
+    },
+    {
+      "id": "HARRY_2010-11-10",
+      "mainTitle": "ハリー・ポッター",
+      "subTitle": "",
+      "startDate": "2010-11-10",
+      "endDate": "2010-12-10",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/harry",
+      "workTitle": "ハリー・ポッター",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "懐中時計",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "トランク型エコバッグ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約50cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "クィディッチマフラータオル：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "クィディッチマフラータオル：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "メモ&ふせんセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約21cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "メモ&ふせんセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約21cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ハニーデュークスストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ハニーデュークスストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ハニーデュークスストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "懐中時計限定カラーver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全長約7cm"
+        }
+      ]
+    },
+    {
+      "id": "OPI_2010-11-03",
+      "mainTitle": "ワンピース",
+      "subTitle": "～マリンフォード編　スペシャルエディション～",
+      "startDate": "2010-11-03",
+      "endDate": "2010-12-03",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/onep5",
+      "workTitle": "ONE PIECE",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "火拳のエースフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "身長約25cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "エドワード・ニューゲートフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "人形部分の身長約30cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ジャンボタオル",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "ヨコ120×タテ60cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "ルフィ&エースセット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ワールドコレクタブルフィギュア：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "ワールドコレクタブルフィギュア：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "ワールドコレクタブルフィギュア：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 4,
+          "productName": "ワールドコレクタブルフィギュア：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 5,
+          "productName": "ワールドコレクタブルフィギュア：⑤",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 6,
+          "productName": "ワールドコレクタブルフィギュア：⑥",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 7,
+          "productName": "ワールドコレクタブルフィギュア：⑦",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "身長約7cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "クリアファイルセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約30cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "クリアファイルセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約30cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "クリアファイルセット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約30cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "デザインストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "デザインストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "デザインストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "デザインストラップ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "エドワード・ニューゲートフィギュアセピアカラーver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "人形部分の身長約30cm"
+        }
+      ]
+    },
+    {
+      "id": "EVA_2010-10-26",
+      "mainTitle": "ヱヴァンゲリヲン新劇場版",
+      "subTitle": "",
+      "startDate": "2010-10-26",
+      "endDate": "2010-11-26",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/evacom-3",
+      "workTitle": "新世紀エヴァンゲリオン",
+      "series": "ヱヴァンゲリヲン新劇場版",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "サキエル マウス＆マウスパッド",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "マウス/タテ約12cm、"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ゼーレ カリキュレーター",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約13cm×ヨコ約7cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ロンギヌスペン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約18cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "名刺&カードケース：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm×ヨコ約9cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "名刺&カードケース：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm×ヨコ約9cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 3,
+          "productName": "名刺&カードケース：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm×ヨコ約9cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 4,
+          "productName": "名刺&カードケース：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm×ヨコ約9cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ブロックメモ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約12cm×ヨコ約8cm×高さ約2cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "ブロックメモ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約12cm×ヨコ約8cm×高さ約2cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "ブロックメモ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約12cm×ヨコ約8cm×高さ約2cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 4,
+          "productName": "ブロックメモ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約12cm×ヨコ約8cm×高さ約2cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ハードカバーノート&デザインステッカー：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ハードカバーノート/タテ約21cm×ヨコ約15cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ハードカバーノート&デザインステッカー：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ハードカバーノート/タテ約21cm×ヨコ約15cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ハードカバーノート&デザインステッカー：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ハードカバーノート/タテ約21cm×ヨコ約15cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "ハードカバーノート&デザインステッカー：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ハードカバーノート/タテ約21cm×ヨコ約15cm"
+        },
+        {
+          "prizeName": "ラストワン賞",
+          "sortOrder": 900,
+          "branchNo": 1,
+          "productName": "ゼーレカリキュレーター クリアver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約13cm×ヨコ約7cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "サキエル マウスクリアVer.＆マウスパッド",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": ""
+        }
+      ]
+    },
+    {
+      "id": "NATUME_2010-10-19",
+      "mainTitle": "夏目友人帳",
+      "subTitle": "～ほっこりニャンコ先生～",
+      "startDate": "2010-10-19",
+      "endDate": "2010-11-19",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/natume3",
+      "workTitle": "夏目友人帳",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ほっこりニャンコ先生ぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約40cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ニャンコ先生土鍋",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約19cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "おねむりニャンコクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約35cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "和風な食器セレクション：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約18cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "和風な食器セレクション：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約18cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "手のひらソフビフィギュア：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "手のひらソフビフィギュア：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "手のひらソフビフィギュア：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 4,
+          "productName": "手のひらソフビフィギュア：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "フィギュア付きふさふさストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "フィギュア全長約3.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "フィギュア付きふさふさストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "フィギュア全長約3.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "フィギュア付きふさふさストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "フィギュア全長約3.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "リングノート＆シールセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ノート全長約16.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "リングノート＆シールセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ノート全長約16.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "リングノート＆シールセット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ノート全長約16.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "リングノート＆シールセット：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ノート全長約16.5cm"
+        },
+        {
+          "prizeName": "ラストワン賞",
+          "sortOrder": 900,
+          "branchNo": 1,
+          "productName": "ほっこり黒ニャンコぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "手のひらソフビフィギュア 金・銀2体セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全長約8cm"
+        }
+      ]
+    },
+    {
+      "id": "FAFA_2010-10-12",
+      "mainTitle": "ファーファ",
+      "subTitle": "",
+      "startDate": "2010-10-12",
+      "endDate": "2010-11-12",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/fafa",
+      "workTitle": "ファーファ",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約35cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "アップリケクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "縦約50cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "マグカップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "高さ約8.5cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 2,
+          "productName": "マグカップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "高さ約8.5cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "ポーチ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "横幅約17cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "ポーチ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "横幅約17cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "クリアファイル＆ステーショナリーセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "クリアファイル/縦約30cm、A5ダイカットノート/縦約21cm、メモ帳/横約10cm、ペンケース/横約20cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "クリアファイル＆ステーショナリーセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "クリアファイル/縦約30cm、A5ダイカットノート/縦約21cm、メモ帳/横約10cm、ペンケース/横約20cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "クリアファイル＆ステーショナリーセット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "クリアファイル/縦約30cm、A5ダイカットノート/縦約21cm、メモ帳/横約10cm、ペンケース/横約20cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "パッケージ入りストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ぬいぐるみ/全長約8cm、パッケージ/縦約19cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "パッケージ入りストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ぬいぐるみ/全長約8cm、パッケージ/縦約19cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "パッケージ入りストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ぬいぐるみ/全長約8cm、パッケージ/縦約19cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "パッケージ入りストラップ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ぬいぐるみ/全長約8cm、パッケージ/縦約19cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ぬいぐるみ おすましver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全長約35cm"
+        }
+      ]
+    },
+    {
+      "id": "STITCH_2010-10-05",
+      "mainTitle": "スティッチ",
+      "subTitle": "～ハロウィンバージョン2010～",
+      "startDate": "2010-10-05",
+      "endDate": "2010-11-05",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/sh10",
+      "workTitle": "スティッチ",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "デジタルフォトフレーム",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "横幅約13cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "スピーカー付きぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約25cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ジャンボプリントクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "縦約68cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "ハロウィンマスコットギフト：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "高さ約15cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "ハロウィンマスコットギフト：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "高さ約15cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "シュシュでくるりんセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "左/縦約34cm（バッグ）、右/縦約20cm（巾着）"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "シュシュでくるりんセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "左/縦約34cm（バッグ）、右/縦約20cm（巾着）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "スティッチ型タンブラー：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "高さ約14cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "スティッチ型タンブラー：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "高さ約14cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "ロングタオル：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "長さ約100cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "ロングタオル：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "長さ約100cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "ボウル皿：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "横幅約13cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "ボウル皿：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "横幅約13cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "3WAYストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "マスコット部分/縦約4cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 2,
+          "productName": "3WAYストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "マスコット部分/縦約4cm"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 1,
+          "productName": "フタ付きケースセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "フタ付きケース/横幅約12cm、カトラリーセットケース部分/横幅約14cm、バンダナ/横幅約40cm"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 2,
+          "productName": "フタ付きケースセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "フタ付きケース/横幅約12cm、カトラリーセットケース部分/横幅約14cm、バンダナ/横幅約40cm"
+        }
+      ]
+    },
+    {
+      "id": "KBSN_2010-09-29",
+      "mainTitle": "カピバラさん",
+      "subTitle": "～トリッキュ・オア・トリート〜",
+      "startDate": "2010-09-29",
+      "endDate": "2010-10-29",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/kapi-torikkyu",
+      "workTitle": "カピバラさん",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ハロウィン帽子ぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約38cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "スイーツラッピングクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約40cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "3wayブランケット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約95cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "キャニスター：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "キャニスター：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "スイーツタオルセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タオル全長約24cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "スイーツタオルセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タオル全長約24cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "えらべるポーチ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "黄色 全長約18cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "えらべるポーチ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "黄色 全長約18cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "えらべるポーチ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "黄色 全長約18cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "ぬいぐるみストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4～7cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "ぬいぐるみストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4～7cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "ぬいぐるみストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約4～7cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ハロウィン帽子ぬいぐるみ～ホワイトさんver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全長約38cm"
+        }
+      ]
+    },
+    {
+      "id": "MONHUN_2010-09-13",
+      "mainTitle": "モンハン日記ぽかぽかアイルー村",
+      "subTitle": "",
+      "startDate": "2010-09-13",
+      "endDate": "2010-10-13",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/airu",
+      "workTitle": "モンスターハンター",
+      "series": "アイルーシリーズ",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "アイルービッグクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "横幅約55cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ティガレックスソフビ貯金箱",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約15cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "アイルーぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約20cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "カレー皿：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "横幅約26cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "カレー皿：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "横幅約26cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "携帯パブミラー：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "高さ約11.5cm（パブミラー）"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "携帯パブミラー：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "高さ約11.5cm（パブミラー）"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "携帯パブミラー：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "高さ約11.5cm（パブミラー）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ロングタオル：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "長さ約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ロングタオル：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "長さ約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ロングタオル：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "長さ約100cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "アイテムペン：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "長さ約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "アイテムペン：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "長さ約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "アイテムペン：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "長さ約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "アイテムペン：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "長さ約12cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "カラフルカップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種（3個セット）",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "カラフルカップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種（3個セット）",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "カラフルカップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種（3個セット）",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "アイルービッグクッション表情変えVer.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": ""
+        }
+      ]
+    },
+    {
+      "id": "RKM_2010-09-03",
+      "mainTitle": "森のリラックマ",
+      "subTitle": "",
+      "startDate": "2010-09-03",
+      "endDate": "2010-10-03",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/mori_rira",
+      "workTitle": "リラックマ",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "くつろぎぬいぐるみクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約58cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ぬいぐるみクロック",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約25cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "スチールマルチケース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約30cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "マスコット付きショルダーストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約60cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "マスコット付きショルダーストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約60cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "選べるおしょくじ食器：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "皿全長約14cm、カップ全長約9cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "選べるおしょくじ食器：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "皿全長約14cm、カップ全長約9cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ミニポーチセレクション：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ミニポーチセレクション：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ミニポーチセレクション：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "ハンドタオルセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約23cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "ハンドタオルセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約23cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "ハンドタオルセット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約23cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "缶ケース＆おめかしセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約10cm(缶ケース)"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "缶ケース＆おめかしセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約10cm(缶ケース)"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "缶ケース＆おめかしセット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約10cm(缶ケース)"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ぬいぐるみクロック～コリラックマver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": ""
+        }
+      ]
+    },
+    {
+      "id": "M-NANOHA_2010-08-25",
+      "mainTitle": "魔法少女リリカルなのは The MOVIE 1st",
+      "subTitle": "",
+      "startDate": "2010-08-25",
+      "endDate": "2010-09-25",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/nanoha",
+      "workTitle": "魔法少女リリカルなのは",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "高町なのはプレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約20cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "フェイト・テスタロッサプレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約20cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "クッション「魔法少女リリカルなのは The MOVIE 1st」",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約60cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "文具セット「魔法少女リリカルなのは The MOVIE 1st」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "A4サイズ（ノート）"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "文具セット「魔法少女リリカルなのは The MOVIE 1st」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "A4サイズ（ノート）"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ネックストラップデバイスペン：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約16cm（デバイスペン）"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "ネックストラップデバイスペン：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約16cm（デバイスペン）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "プレミアムアートグラス「魔法少女リリカルなのは The MOVIE 1st」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全高約16cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "プレミアムアートグラス「魔法少女リリカルなのは The MOVIE 1st」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全高約16cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "プレミアムアートグラス「魔法少女リリカルなのは The MOVIE 1st」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全高約16cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "きゅんキャラ「魔法少女リリカルなのは The MOVIE 1st」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "きゅんキャラ「魔法少女リリカルなのは The MOVIE 1st」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "きゅんキャラ「魔法少女リリカルなのは The MOVIE 1st」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "きゅんキャラ「魔法少女リリカルなのは The MOVIE 1st」：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "高町なのは＆フェイト・テスタロッサプレミアムフィギュアスペシャル2体セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "高町なのは/全高約20cm（本体部分）、フェイト・テスタロッサ/全高約20cm（本体部分）"
+        }
+      ]
+    },
+    {
+      "id": "IGG_2010-08-24",
+      "mainTitle": "いたずらぐまのグル～ミ～",
+      "subTitle": "～SWEETS＆MESSY PARTY〜",
+      "startDate": "2010-08-24",
+      "endDate": "2010-09-24",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/gloomy-sweets",
+      "workTitle": "いたずらぐまのグル～ミ～",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ジャンボぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約38cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "フェイスタオル：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約75cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 2,
+          "productName": "フェイスタオル：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約75cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 3,
+          "productName": "フェイスタオル：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約75cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 2,
+          "productName": "ストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 3,
+          "productName": "ストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 4,
+          "productName": "ストラップ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ジャンボぬいぐるみ～限定mocha ver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": "全長約38cm"
+        }
+      ]
+    },
+    {
+      "id": "MCRS-F_2010-08-17",
+      "mainTitle": "劇場版マクロスＦ",
+      "subTitle": "～イツワリノウタヒメ～ ギラサマアンコール！！",
+      "startDate": "2010-08-17",
+      "endDate": "2010-09-17",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/maf2_encore",
+      "workTitle": "マクロスF（フロンティア）",
+      "series": "劇場版マクロスF",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "黒うさぎ ドキドキカラーver. シェリル・ノーム プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約22cm（頭頂部）"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "白うさぎ デレデレカラーver. シェリル・ノーム プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約22cm（頭頂部）"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ペパーミントキャンディver. ランカ・リー プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約20cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "娘娘中華皿【レンゲ付】～メキメキver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "お皿/ヨコ約20cm、レンゲ/タテ約13cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "でふぉめか「劇場版マクロスＦメカニクス～バレバレver.～」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "でふぉめか「劇場版マクロスＦメカニクス～バレバレver.～」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "でふぉめか「劇場版マクロスＦメカニクス～バレバレver.～」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "プレミアムアートグラス「劇場版マクロスＦ～クラクラver.～」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "プレミアムアートグラス「劇場版マクロスＦ～クラクラver.～」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "プレミアムアートグラス「劇場版マクロスＦ～クラクラver.～」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 5,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：⑤",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 6,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：⑥",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 7,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：⑦",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 8,
+          "productName": "きゅんキャラ「劇場版マクロスＦキャラクターズ～ギラギラver.～」：⑧",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "シェリル・ノーム&ランカ・リープレミアムフィギュアギラサマver.2体セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "",
+          "size": ""
+        }
+      ]
+    },
+    {
+      "id": "OPI_2010-08-11",
+      "mainTitle": "ワンピース",
+      "subTitle": "～マリンフォード編～",
+      "startDate": "2010-08-11",
+      "endDate": "2010-09-11",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/onep4",
+      "workTitle": "ONE PIECE",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "火拳のエースフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "身長約25cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "エドワード・ニューゲートフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "人形部分の身長約30cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "チョッパーTシャツぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約25cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "ジャンボタオル",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "ヨコ約120cm × タテ約90cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "BIG サイズカップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約23cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "BIG サイズカップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約23cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "BIG サイズカップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約23cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "カードスタンドフィギュア：ルフィ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "カードスタンドフィギュア：クマ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "カードスタンドフィギュア：チョッパー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "カードスタンドフィギュア：ハンコック",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約5.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "アートノート：エース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約18.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "アートノート：ルフィ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約18.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "アートノート：チョッパー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約18.5cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "アートノート：ボンクレー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約18.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "クリアファイルセット：麦わら海賊団セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約30cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "クリアファイルセット：海軍＆王下七武海セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約30cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "クリアファイルセット：白ひげ海賊団セット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約30cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "デザインストラップ：ルフィ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 2,
+          "productName": "デザインストラップ：チョッパー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 3,
+          "productName": "デザインストラップ：エース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 4,
+          "productName": "デザインストラップ：ハンコック",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約9cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "火拳のエースフィギュアセピアカラーver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約25cm"
+        }
+      ]
+    },
+    {
+      "id": "DB_2010-08-06",
+      "mainTitle": "ドラゴンボール改",
+      "subTitle": "～最高レベルの決戦編～",
+      "startDate": "2010-08-06",
+      "endDate": "2010-09-06",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/dbkai_ks",
+      "workTitle": "ドラゴンボール",
+      "series": "ドラゴンボール改",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "孫悟空&神龍フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "完全体セルフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約13.5cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "超ベジータフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約18cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "超孫悟飯フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約19cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "陶器タンブラー：神龍",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12.5cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "陶器タンブラー：改マーク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12.5cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "陶器タンブラー：神＆魔",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ロングタオル：神龍",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ロングタオル：大猿",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ロングタオル：レッドリボン軍",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "ロングタオル：カプセルコーポレーション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 5,
+          "productName": "ロングタオル：ミスター・ポポ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 6,
+          "productName": "ロングタオル：ミスター・サタン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "デザインバッグ：神龍",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "バッグ 全長約50cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "デザインバッグ：カプセルコーポレーション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "バッグ 全長約50cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "デザインバッグ：レッドリボン軍",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "バッグ 全長約50cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "デザインバッグ：ドラゴンレーダー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "バッグ 全長約50cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "根付：大猿(ブロンズ)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "フィギュア全長約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "根付：大猿(ゴールド)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "フィギュア全長約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "根付：カリン様(ブロンズ)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "フィギュア全長約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "根付：カリン様(ゴールド)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "フィギュア全長約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 5,
+          "productName": "根付：神龍(ブロンズ)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "フィギュア全長約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 6,
+          "productName": "根付：神龍(シルバー)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "フィギュア全長約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 7,
+          "productName": "根付：神龍(ゴールド)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全7種",
+          "size": "フィギュア全長約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "VSトランクスフィギュア：17号",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 2,
+          "productName": "VSトランクスフィギュア：18号",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 3,
+          "productName": "VSトランクスフィギュア：セル(第一形態)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 4,
+          "productName": "VSトランクスフィギュア：トランクス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 5,
+          "productName": "VSトランクスフィギュア：17号(スペシャルカラー)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 6,
+          "productName": "VSトランクスフィギュア：18号(スペシャルカラー)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 7,
+          "productName": "VSトランクスフィギュア：セル(第一形態：スペシャルカラー)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 8,
+          "productName": "VSトランクスフィギュア：トランクス(スペシャルカラー)",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全8種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "天使孫悟空&神龍フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約20cm"
+        }
+      ]
+    },
+    {
+      "id": "KRID_2010-08-01",
+      "mainTitle": "仮面ライダーシリーズ",
+      "subTitle": "～仮面ライダーＷ（ダブル）決戦編～",
+      "startDate": "2010-08-01",
+      "endDate": "2010-09-01",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/riderw_bt",
+      "workTitle": "仮面ライダーシリーズ",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "サイクロンジョーカーエクストリーム ビッグマスク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約23cm(台座含む)"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ファングジョーカー ビッグソフビ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約25cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "サイクロントリガー フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約15cm(台座含む)"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "ナスカ・ドーパント フィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約15cm(台座含む)"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ガイアメモリメモ＆ケース：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約9cm(ケース)、サイズ：横幅約10.5cm(メモ)"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "ガイアメモリメモ＆ケース：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約9cm(ケース)、サイズ：横幅約10.5cm(メモ)"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "ガイアメモリメモ＆ケース：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約9cm(ケース)、サイズ：横幅約10.5cm(メモ)"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 4,
+          "productName": "ガイアメモリメモ＆ケース：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約9cm(ケース)、サイズ：横幅約10.5cm(メモ)"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ロンググラス：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "高さ約14cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ロンググラス：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "高さ約14cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ロンググラス：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "高さ約14cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "メモリガジェットストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約4cm(フィギュア)、サイズ：高さ約6.8cm(メモリガジェット)"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "メモリガジェットストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約4cm(フィギュア)、サイズ：高さ約6.8cm(メモリガジェット)"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "メモリガジェットストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約4cm(フィギュア)、サイズ：高さ約6.8cm(メモリガジェット)"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "メモリガジェットストラップ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "サイズ：高さ約4cm(フィギュア)、サイズ：高さ約6.8cm(メモリガジェット)"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "デフォルメキーホルダー：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "デフォルメキーホルダー：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "デフォルメキーホルダー：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約4.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "デフォルメキーホルダー：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約4.5cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "「サイクロンサイクロンビッグマスク」または「ジョーカージョーカービッグマスク」",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約23cm(台座含む)"
+        }
+      ]
+    },
+    {
+      "id": "KBSN_2010-07-29",
+      "mainTitle": "カピバラさん",
+      "subTitle": "～本屋さんに来ました～",
+      "startDate": "2010-07-29",
+      "endDate": "2010-08-29",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/kapi_honya",
+      "workTitle": "カピバラさん",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "のすのす絵本ぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約38cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "くつろぎクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "幅約35cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ぷっくりレリーフマグカップ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "しっかりノート＆しおりセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "ノート A5サイズ"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "しっかりノート＆しおりセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "ノート A5サイズ"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "折りたたみケース：こげ茶",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "こげ茶色のケース 全長約25cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "折りたたみケース：オレンジ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "オレンジ色のケース 全長約19cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "折りたたみケース：ネイビー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "ネイビー色のケース 全長約20cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ぬいぐるみクリーナーストラップ：カピバラさん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ぬいぐるみクリーナーストラップ：ホワイトさん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ぬいぐるみクリーナーストラップ：リーゼントくん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "ぬいぐるみクリーナーストラップ：なまけものくん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約5cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "のすのす絵本ぬいぐるみ～ホワイトさんver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約38cm"
+        }
+      ]
+    },
+    {
+      "id": "KBSN_2010-07-26",
+      "mainTitle": "カピバラさん",
+      "subTitle": "～すてきなお菓子屋さん2010～",
+      "startDate": "2010-07-26",
+      "endDate": "2010-08-26",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/kapi_okashi2010",
+      "workTitle": "カピバラさん",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "のすのすロールケーキぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約38cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "お菓子屋さんクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約35cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "クーラーバッグ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約30cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "ハンドタオルセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "ハンドタオルセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 3,
+          "productName": "ハンドタオルセット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "メタルチャームストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "パーツ部分 全長約1.5～5cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "メタルチャームストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "パーツ部分 全長約1.5～5cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "メタルチャームストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "パーツ部分 全長約1.5～5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "グラス：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "グラス：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "グラス：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "グラス：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "のすのすロールケーキぬいぐるみ～ホワイトさんver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約38cm"
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 1,
+          "productName": "なにが当たっても必ずもらえる入浴料：チョコ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": ""
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 2,
+          "productName": "なにが当たっても必ずもらえる入浴料：ストロベリー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": ""
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 3,
+          "productName": "なにが当たっても必ずもらえる入浴料：バニラ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": ""
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 4,
+          "productName": "なにが当たっても必ずもらえる入浴料：ミルクティー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": ""
+        }
+      ]
+    },
+    {
+      "id": "LUPIN-3_2010-07-02",
+      "mainTitle": "ルパン三世1st.",
+      "subTitle": "",
+      "startDate": "2010-07-02",
+      "endDate": "2010-08-02",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/lupin",
+      "workTitle": "ルパン三世",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ルパン＆モデルカー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "ヨコ約35cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "不二子＆モデルバイク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "ヨコ約20cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "五ェ門真っ二つミニブックエンド",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約12cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "名画頂きフィギュア：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タテ約18cm(※9cm × 5.5cmの用紙が入ります。)"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "名画頂きフィギュア：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タテ約18cm(※9cm × 5.5cmの用紙が入ります。)"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "スリムスタンドボールペン：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約13cm（台座含まず）"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "スリムスタンドボールペン：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約13cm（台座含まず）"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "スリムスタンドボールペン：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約13cm（台座含まず）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ハードに決めるぜノート＆予告状ブックマーク：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "タテ約21cm（ノート）、ヨコ約5cm（しおり）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ハードに決めるぜノート＆予告状ブックマーク：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "タテ約21cm（ノート）、ヨコ約5cm（しおり）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ハードに決めるぜノート＆予告状ブックマーク：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "タテ約21cm（ノート）、ヨコ約5cm（しおり）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "ハードに決めるぜノート＆予告状ブックマーク：五ェ門",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "タテ約21cm（ノート）、ヨコ約5cm（しおり）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 5,
+          "productName": "ハードに決めるぜノート＆予告状ブックマーク：銭形",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "タテ約21cm（ノート）、ヨコ約5cm（しおり）"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 6,
+          "productName": "ハードに決めるぜノート＆予告状ブックマーク：予告状柄",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "タテ約21cm（ノート）、ヨコ約5cm（しおり）"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "手錠＆フィギュアストラップ：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "タテ約8cm（フィギュア）"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "手錠＆フィギュアストラップ：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "タテ約8cm（フィギュア）"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "手錠＆フィギュアストラップ：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "タテ約8cm（フィギュア）"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "手錠＆フィギュアストラップ：五ェ門",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "タテ約8cm（フィギュア）"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 5,
+          "productName": "手錠＆フィギュアストラップ：銭形",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "タテ約8cm（フィギュア）"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "スタイリッシュグラス：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "スタイリッシュグラス：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "スタイリッシュグラス：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "スタイリッシュグラス：五ェ門",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "不二子＆モデルバイク スペシャルバージョン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "ヨコ約20cm"
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 1,
+          "productName": "必ずもらえる　お札デザインのメモ帳：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ヨコ約15.6cm"
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 2,
+          "productName": "必ずもらえる　お札デザインのメモ帳：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ヨコ約15.6cm"
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 3,
+          "productName": "必ずもらえる　お札デザインのメモ帳：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ヨコ約15.6cm"
+        },
+        {
+          "prizeName": "おまけ",
+          "sortOrder": 903,
+          "branchNo": 4,
+          "productName": "必ずもらえる　お札デザインのメモ帳：五ェ門",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "ヨコ約15.6cm"
+        }
+      ]
+    },
+    {
+      "id": "ODORU_2010-06-25",
+      "mainTitle": "踊る大捜査線 THE MOVIE 3",
+      "subTitle": "",
+      "startDate": "2010-06-25",
+      "endDate": "2010-07-25",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/odoru",
+      "workTitle": "踊る大捜査線",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "カエル急便車型マウス＆マウスパッド",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "マウス タテ約10cm、マウスパッド ヨコ約20cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "電子式卓上計算機",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "エコバッグ：WPS",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約55cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 2,
+          "productName": "エコバッグ：カエル急便",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約55cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 3,
+          "productName": "エコバッグ：湾岸君",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約55cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "バケツ型ペン立て：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約12cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "バケツ型ペン立て：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約12cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 3,
+          "productName": "バケツ型ペン立て：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約12cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ロールペーパー：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "幅約11cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "ロールペーパー：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "幅約11cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "ロールペーパー：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "幅約11cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ブロックメモ：WPSマーク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約8cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ブロックメモ：カエル急便",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約8cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "ブロックメモ：湾岸君",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約8cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "踊る大捜査線 THE MOVIE ３ 限定版 起床装置 ｢ヤツを解除せよ！」",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": ""
+        }
+      ]
+    },
+    {
+      "id": "FFF_2010-06-19",
+      "mainTitle": "藤子・Ｆ・不二雄キャラクターズ",
+      "subTitle": "",
+      "startDate": "2010-06-19",
+      "endDate": "2010-07-19",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/fujiko",
+      "workTitle": "藤子・Ｆ・不二雄キャラクターズ",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "藤子・F・不二雄キャラクターズオリジナルクロック",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約18cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "どらやきクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約45cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "パーマンマット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約40cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "コロ助ぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ソフビ貯金箱：ドラえもん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約10.5cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "ソフビ貯金箱：パーマン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約10.5cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "ソフビ貯金箱：コロ助",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約10.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "マフラータオル：パーマン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "マフラータオル：ドラえもん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "マフラータオル：コロ助",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "グラス：ドラえもん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "グラス：パーマン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "グラス：キテレツ大百科に加え",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "グラス：キャラクター集合",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "タイトルロゴストラップ：ドラえもん",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "キャラクターフィギュア 全長約4cm、ロゴプレート　全長約3cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "タイトルロゴストラップ：パーマン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "キャラクターフィギュア 全長約4cm、ロゴプレート　全長約3cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "タイトルロゴストラップ：キテレツ大百科",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "キャラクターフィギュア 全長約4cm、ロゴプレート　全長約3cm"
+        },
+        {
+          "prizeName": "ラストワン賞",
+          "sortOrder": 900,
+          "branchNo": 1,
+          "productName": "オリジナルドラえもんぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "コピーロボットぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約35cm"
+        }
+      ]
+    },
+    {
+      "id": "KBSN_2010-06-17",
+      "mainTitle": "カピバラさん",
+      "subTitle": "～The 5th Anniversary～",
+      "startDate": "2010-06-17",
+      "endDate": "2010-07-17",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/kapi_5th-01",
+      "workTitle": "カピバラさん",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "カピバラさんぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約50cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ホワイトさんぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約50cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "クッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約50cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "スタンドミラー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "高さ約16cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "フェイスタオル：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約75cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "フェイスタオル：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約75cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "バラエティポーチ：バッグインバッグ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約20cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "バラエティポーチ：マルチポーチ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "陶磁器タンブラー：ホワイト",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "陶磁器タンブラー：イエロー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "陶磁器タンブラー：ピンク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約12cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "ぬいぐるみマスコット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "マスコット全長約8cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "ぬいぐるみマスコット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "マスコット全長約8cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "ぬいぐるみマスコット：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "マスコット全長約8cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "ぬいぐるみマスコット：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "マスコット全長約8cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "いわいさんぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約50cm"
+        }
+      ]
+    },
+    {
+      "id": "EVA_2010-05-15",
+      "mainTitle": "ヱヴァンゲリヲン新劇場版：破",
+      "subTitle": "",
+      "startDate": "2010-05-15",
+      "endDate": "2010-06-15",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/evacom2",
+      "workTitle": "新世紀エヴァンゲリオン",
+      "series": "ヱヴァンゲリヲン新劇場版",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ゼーレ光る貯金箱",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約18cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "カバー付ノート：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "A4サイズ"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 2,
+          "productName": "カバー付ノート：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "A4サイズ"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "紙テープセット：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タテ約5cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 2,
+          "productName": "紙テープセット：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タテ約5cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "付箋＜NERVモデル＞：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タテ約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "付箋＜NERVモデル＞：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "タテ約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "補完専用パック",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約17cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "シンクロノート：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約18cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "シンクロノート：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約18cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "シンクロノート：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約18cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "カバー付ノート限定カラーセット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "A4サイズ"
+        }
+      ]
+    },
+    {
+      "id": "OPI_2010-05-03",
+      "mainTitle": "ワンピースフィルム",
+      "subTitle": "～ストロングワールド～",
+      "startDate": "2010-05-03",
+      "endDate": "2010-06-03",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/onepfilm_2",
+      "workTitle": "ONE PIECE",
+      "series": "",
+      "registeredAt": "2026-12-05",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ルフィフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約14cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "フランキーフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約18cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ウソップ＆チョッパーフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "ゾロフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約15cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "サンジフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約15cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ナミフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約14cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "ロビンフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約16cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "ブルックフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約21cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "チョッパーぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約20cm"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 1,
+          "productName": "グラス：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約15cm"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 2,
+          "productName": "グラス：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約15cm"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 3,
+          "productName": "グラス：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "タテ約15cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 1,
+          "productName": "クリアファイルセット：ルフィ、ナミ、ブルック",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "A4サイズ"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 2,
+          "productName": "クリアファイルセット：チョッパー、ウソップ、ロビン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "A4サイズ"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 3,
+          "productName": "クリアファイルセット：ゾロ、サンジ、フランキー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "A4サイズ"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 1,
+          "productName": "チョッパーストラップ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約4cm(マスコット部分)"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 2,
+          "productName": "チョッパーストラップ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約4cm(マスコット部分)"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 3,
+          "productName": "チョッパーストラップ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約4cm(マスコット部分)"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 4,
+          "productName": "チョッパーストラップ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約4cm(マスコット部分)"
+        },
+        {
+          "prizeName": "M賞",
+          "sortOrder": 13,
+          "branchNo": 1,
+          "productName": "バンダナ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約50cm×ヨコ約50cm"
+        },
+        {
+          "prizeName": "M賞",
+          "sortOrder": 13,
+          "branchNo": 2,
+          "productName": "バンダナ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約50cm×ヨコ約50cm"
+        },
+        {
+          "prizeName": "M賞",
+          "sortOrder": 13,
+          "branchNo": 3,
+          "productName": "バンダナ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約50cm×ヨコ約50cm"
+        },
+        {
+          "prizeName": "M賞",
+          "sortOrder": 13,
+          "branchNo": 4,
+          "productName": "バンダナ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "タテ約50cm×ヨコ約50cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "チョッパーぬいぐるみ限定ビッグver.2",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "タテ約35cm"
+        }
+      ]
+    },
     {
       "id": "INA11_2010-04-28",
       "mainTitle": "イナズマイレブン",
@@ -2190,7 +7985,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/chotwo",
       "workTitle": "ONE PIECE",
-      "series": "",
+      "series": "チョッパー コレクション",
       "registeredAt": "2026-11-24",
       "prizes": [
         {
@@ -2604,7 +8399,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/riderw",
-      "workTitle": "仮面ライダー",
+      "workTitle": "仮面ライダーシリーズ",
       "series": "",
       "registeredAt": "2026-11-21",
       "prizes": [
@@ -3483,7 +9278,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/gundam30th",
       "workTitle": "機動戦士ガンダム",
-      "series": "機動戦士ガンダム",
+      "series": "",
       "registeredAt": "2026-11-21",
       "prizes": [
         {
@@ -4166,7 +9961,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/me14",
       "workTitle": "マクロスF（フロンティア）",
-      "series": "マクロスF（フロンティア）",
+      "series": "",
       "registeredAt": "2026-11-20",
       "prizes": [
         {
@@ -5858,7 +11653,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/117",
-      "workTitle": "仮面ライダー",
+      "workTitle": "仮面ライダーシリーズ",
       "series": "",
       "registeredAt": "2026-11-09",
       "prizes": [
@@ -7714,7 +13509,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/77",
       "workTitle": "マクロスF（フロンティア）",
-      "series": "マクロスF（フロンティア）",
+      "series": "",
       "registeredAt": "2026-11-01",
       "prizes": [
         {
@@ -7732,7 +13527,7 @@
     },
     {
       "id": "DB_2009-03-21",
-      "mainTitle": "ドラゴンボールＺ",
+      "mainTitle": "ドラゴンボールZ",
       "subTitle": "～ナメック星編～",
       "startDate": "2009-03-21",
       "endDate": "2009-04-21",
@@ -7740,7 +13535,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/89",
       "workTitle": "ドラゴンボール",
-      "series": "ドラゴンボールＺ",
+      "series": "ドラゴンボールZ",
       "registeredAt": "2026-11-01",
       "prizes": [
         {
@@ -8122,7 +13917,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/84",
       "workTitle": "ドラえもん",
-      "series": "ドラえもん",
+      "series": "",
       "registeredAt": "2026-11-01",
       "prizes": [
         {
@@ -8294,7 +14089,7 @@
     },
     {
       "id": "DB_2009-01-24",
-      "mainTitle": "ドラゴンボールＺ",
+      "mainTitle": "ドラゴンボールZ",
       "subTitle": "～サイヤ人襲来編～",
       "startDate": "2009-01-24",
       "endDate": "2009-02-24",
@@ -8302,7 +14097,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/73",
       "workTitle": "ドラゴンボール",
-      "series": "ドラゴンボールＺ",
+      "series": "ドラゴンボールZ",
       "registeredAt": "2026-10-30",
       "prizes": [
         {
@@ -8694,7 +14489,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/72",
-      "workTitle": "仮面ライダー",
+      "workTitle": "仮面ライダーシリーズ",
       "series": "",
       "registeredAt": "2026-10-30",
       "prizes": [
@@ -9088,7 +14883,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/69",
       "workTitle": "ドラゴンボール",
-      "series": "ドラゴンボールＺ",
+      "series": "ドラゴンボールZ",
       "registeredAt": "2026-10-30",
       "prizes": [
         {
@@ -9180,7 +14975,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/63",
       "workTitle": "コードギアス反逆のルルーシュ",
-      "series": "",
+      "series": "コードギアス反逆のルルーシュR2",
       "registeredAt": "2026-10-29",
       "prizes": [
         {
@@ -9342,7 +15137,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/64",
       "workTitle": "機動戦士ガンダム",
-      "series": "機動戦士ガンダム",
+      "series": "",
       "registeredAt": "2026-10-29",
       "prizes": [
         {
@@ -9713,7 +15508,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/61",
       "workTitle": "ウルトラマンシリーズ",
-      "series": "ウルトラマンシリーズ",
+      "series": "",
       "registeredAt": "2026-10-29",
       "prizes": [
         {
@@ -10892,7 +16687,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/53",
       "workTitle": "ドラゴンボール",
-      "series": "ドラゴンボール",
+      "series": "",
       "registeredAt": "2026-10-25",
       "prizes": [
         {
@@ -12350,7 +18145,7 @@
     },
     {
       "id": "DB_2008-02-16",
-      "mainTitle": "ドラゴンボールＺ",
+      "mainTitle": "ドラゴンボールZ",
       "subTitle": "〜限界突破編〜",
       "startDate": "2008-02-16",
       "endDate": "2008-03-16",
@@ -12358,7 +18153,7 @@
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/10",
       "workTitle": "ドラゴンボール",
-      "series": "ドラゴンボールＺ",
+      "series": "ドラゴンボールZ",
       "registeredAt": "2026-10-01",
       "prizes": [
         {
@@ -12560,7 +18355,6 @@
         "疾風伝"
       ],
       "series": [
-        "NARUTO-ナルト-",
         "NARUTO-ナルト- 疾風伝"
       ]
     },
@@ -12572,7 +18366,9 @@
         "ワンピ",
         "ONE"
       ],
-      "series": []
+      "series": [
+        "チョッパー コレクション"
+      ]
     },
     {
       "name": "To LOVEる-とらぶる-",
@@ -12584,12 +18380,41 @@
       "series": []
     },
     {
+      "name": "いたずらぐまのグル～ミ～",
+      "kana": "いたずらぐまのぐるーみー",
+      "aliases": [
+        "グルーミー"
+      ],
+      "series": []
+    },
+    {
       "name": "けいおん！",
       "kana": "けいおん",
       "aliases": [
         "軽音"
       ],
-      "series": []
+      "series": [
+        "けいおん！！"
+      ]
+    },
+    {
+      "name": "とあるシリーズ",
+      "kana": "とあるしりーず",
+      "aliases": [
+        "とある魔術の",
+        "とある科学の",
+        "禁書目録",
+        "超電磁砲",
+        "一方通行",
+        "インデックス",
+        "レールガン",
+        "アクセラレータ"
+      ],
+      "series": [
+        "とある魔術の禁書目録",
+        "とある科学の超電磁砲",
+        "とある科学の一方通行"
+      ]
     },
     {
       "name": "らき☆すた",
@@ -12609,6 +18434,14 @@
       "series": []
     },
     {
+      "name": "ウサビッチ",
+      "kana": "うさびっち",
+      "aliases": [
+        "USAVICH"
+      ],
+      "series": []
+    },
+    {
       "name": "ウルトラマンシリーズ",
       "kana": "うるとらまん",
       "aliases": [
@@ -12616,7 +18449,6 @@
         "ウルトラマンシリーズ"
       ],
       "series": [
-        "ウルトラマンシリーズ",
         "ウルトラ怪獣"
       ]
     },
@@ -12684,7 +18516,6 @@
         "Code Geass"
       ],
       "series": [
-        "コードギアス反逆のルルーシュ",
         "コードギアス反逆のルルーシュR2"
       ]
     },
@@ -12709,6 +18540,14 @@
       "series": []
     },
     {
+      "name": "チェブラーシカ",
+      "kana": "ちぇぶらーしか",
+      "aliases": [
+        "Cheburashka"
+      ],
+      "series": []
+    },
+    {
       "name": "ドラえもん",
       "kana": "どらえもん",
       "aliases": [
@@ -12716,7 +18555,6 @@
         "DORAEMON"
       ],
       "series": [
-        "ドラえもん",
         "映画ドラえもん"
       ]
     },
@@ -12727,12 +18565,28 @@
         "DRAGON BALL"
       ],
       "series": [
-        "ドラゴンボール",
-        "ドラゴンボールＺ",
+        "ドラゴンボールZ",
         "ドラゴンボール改",
         "ドラゴンボール超",
         "ドラゴンボールGT"
       ]
+    },
+    {
+      "name": "ハリー・ポッター",
+      "kana": "はりーぽったー",
+      "aliases": [
+        "ハリポタ",
+        "Harry Potter"
+      ],
+      "series": []
+    },
+    {
+      "name": "ファーファ",
+      "kana": "ふぁーふぁ",
+      "aliases": [
+        "fafa"
+      ],
+      "series": []
     },
     {
       "name": "プリキュア",
@@ -12741,9 +18595,17 @@
         "precure"
       ],
       "series": [
-        "プリキュア",
         "ハートキャッチプリキュア！"
       ]
+    },
+    {
+      "name": "ポケットモンスター",
+      "kana": "ぽけっともんすたー",
+      "aliases": [
+        "ポケモン",
+        "pokemon"
+      ],
+      "series": []
     },
     {
       "name": "マクロスF（フロンティア）",
@@ -12753,7 +18615,6 @@
         "劇場版マクロスF"
       ],
       "series": [
-        "マクロスF（フロンティア）",
         "劇場版マクロスF"
       ]
     },
@@ -12765,7 +18626,9 @@
         "モンハン",
         "Monster Hunter"
       ],
-      "series": []
+      "series": [
+        "アイルーシリーズ"
+      ]
     },
     {
       "name": "リラックマ",
@@ -12776,8 +18639,18 @@
       "series": []
     },
     {
-      "name": "仮面ライダー",
-      "kana": "かめんらいだー",
+      "name": "ルパン三世",
+      "kana": "るぱんさんせい",
+      "aliases": [
+        "Lupin"
+      ],
+      "series": [
+        "Lupin the third"
+      ]
+    },
+    {
+      "name": "仮面ライダーシリーズ",
+      "kana": "かめんらいだーしりーず",
       "aliases": [
         "仮面ライダーシリーズ",
         "Kamen Rider"
@@ -12794,6 +18667,23 @@
       "series": []
     },
     {
+      "name": "天元突破グレンラガン",
+      "kana": "てんげんとっぱぐれんらがん",
+      "aliases": [],
+      "series": [
+        "劇場版 天元突破グレンラガン"
+      ]
+    },
+    {
+      "name": "少年アシベ",
+      "kana": "しょうねんあしべ",
+      "aliases": [
+        "アシベ",
+        "ゴマちゃん"
+      ],
+      "series": []
+    },
+    {
       "name": "新世紀エヴァンゲリオン",
       "kana": "しんせいきえゔぁんげりおん",
       "aliases": [
@@ -12802,7 +18692,6 @@
         "EVANGELION"
       ],
       "series": [
-        "新世紀エヴァンゲリオン",
         "ヱヴァンゲリヲン新劇場版"
       ]
     },
@@ -12814,9 +18703,33 @@
         "GUNDAM"
       ],
       "series": [
-        "機動戦士ガンダム",
         "機動戦士ガンダム00"
       ]
+    },
+    {
+      "name": "涼宮ハルヒシリーズ",
+      "kana": "すずみやはるひしりーず",
+      "aliases": [
+        "ハルヒ",
+        "憂鬱"
+      ],
+      "series": []
+    },
+    {
+      "name": "藤子・Ｆ・不二雄キャラクターズ",
+      "kana": "ふじこえふふじおきゃらくたーず",
+      "aliases": [
+        "Fujiko"
+      ],
+      "series": []
+    },
+    {
+      "name": "西尾維新アニメプロジェクト",
+      "kana": "にしおいしんあにめぷろじぇくと",
+      "aliases": [
+        "維新"
+      ],
+      "series": []
     },
     {
       "name": "豆しば",
@@ -12825,6 +18738,36 @@
         "豆柴",
         "mamesiba"
       ],
+      "series": []
+    },
+    {
+      "name": "踊る大捜査線",
+      "kana": "おどるだいそうさせん",
+      "aliases": [
+        "Odorudaisousasen"
+      ],
+      "series": []
+    },
+    {
+      "name": "銀魂",
+      "kana": "ぎんたま",
+      "aliases": [
+        "GINTAMA"
+      ],
+      "series": []
+    },
+    {
+      "name": "鋼の錬金術師",
+      "kana": "はがねのれんきんじゅつし",
+      "aliases": [
+        "ハガレン"
+      ],
+      "series": []
+    },
+    {
+      "name": "魔法少女リリカルなのは",
+      "kana": "まほうしょうじょりりかるなのは",
+      "aliases": [],
       "series": []
     }
   ],
