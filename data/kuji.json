@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:28:31.811Z",
+  "updatedAt": "2026-12-30T23:57:59.947Z",
   "holidays": [
     "2008-01-01",
     "2008-01-14",
@@ -363,38 +363,1412 @@
   ],
   "kuji": [
     {
-      "id": "MONOGATARI_2012-07-05",
-      "mainTitle": "化物語×偽物語",
+      "id": "RKM_2011-03-27",
+      "mainTitle": "リラックマ ハニー&スマイル",
       "subTitle": "",
-      "startDate": "2012-07-05",
-      "endDate": "2012-08-05",
+      "startDate": "2011-03-27",
+      "endDate": "2011-04-27",
       "thumbnail": "",
       "thumbnailLabel": "",
-      "officialUrl": "https://1kuji.com/products/bxn",
-      "workTitle": "物語シリーズ",
-      "series": [
-        "化物語",
-        "偽物語"
-      ],
-      "registeredAt": "2026-12-10",
+      "officialUrl": "https://1kuji.com/products/rira_honey",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=rira_honey",
+      "workTitle": "リラックマ",
+      "series": [],
+      "registeredAt": "2026-12-20",
       "prizes": [
         {
           "prizeName": "A賞",
           "sortOrder": 1,
           "branchNo": 1,
-          "productName": "阿良々木暦",
-          "subTitle": "きゅんキャラ",
+          "productName": "リラックマBIGぬいぐるみ",
+          "subTitle": "",
           "imageUrl": "",
           "productLink": "",
           "info": "全1種",
-          "size": "全高約10cm"
+          "size": "全長約50cm"
         },
         {
           "prizeName": "B賞",
           "sortOrder": 2,
           "branchNo": 1,
-          "productName": "戦場ヶ原ひたぎ",
+          "productName": "ぬいぐるみ付きホットケーキ型クッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約50cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "仲良しぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "コリラックマ全長約20cm、キイロイトリ全長約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "レシピ付きクッキングセット",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "シリコンケース顔型 全長約11cm、シリコンケース丸型 全長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "集めてガラスアソート：グラス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "グラス 全長約12cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "集めてガラスアソート：ボウル",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "ボウル 全長約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "集めてガラスアソート：ビン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "ビン 全長約11cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "ふんわりぬいぐるみポーチ：リラックマ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約17cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "ふんわりぬいぐるみポーチ：コリラックマ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約17cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "フェイスタオル：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約70cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "フェイスタオル：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約70cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "フェイスタオル：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約70cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "ボンボンバッグチャーム：リラックマ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "ボンボン 全長約6cm、チャーム 全長約3cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "ボンボンバッグチャーム：コリラックマ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "ボンボン 全長約6cm、チャーム 全長約3cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "ギフトパッケージ入りぬいぐるみ：リラックマ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 2,
+          "productName": "ギフトパッケージ入りぬいぐるみ：コリラックマ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 3,
+          "productName": "ギフトパッケージ入りぬいぐるみ：キイロイトリ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約8cm"
+        },
+        {
+          "prizeName": "ラストワン賞",
+          "sortOrder": 900,
+          "branchNo": 1,
+          "productName": "キイロイトリBIGぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約30cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "コリラックマ BIGぬいぐるみ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約40cm"
+        }
+      ]
+    },
+    {
+      "id": "MCRS_2011-03-22",
+      "mainTitle": "マクロスF",
+      "subTitle": "～歌姫コレクション～ セカンドステージ",
+      "startDate": "2011-03-22",
+      "endDate": "2011-04-22",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/maf-2nd",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=maf-2nd",
+      "workTitle": "超時空要塞マクロス",
+      "series": [
+        "マクロスF（フロンティア）"
+      ],
+      "registeredAt": "2026-12-20",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "花魁シェリル プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約22cm（頭頂部）"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "でかきゅんキャラ ランカ 魔法少女パステルver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約18cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "娘娘マグ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "直径約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "スポーツタオル",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ストラップ「マクロスF～ギラサマver.～」",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：シェリル_オベリスクver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：ランカ_ワンピース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：シェリル_フリル",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：ランカ_フリル",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "花魁シェリル プレミアムフィギュア 豪華絢爛ver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約22cm（頭頂部）"
+        }
+      ]
+    },
+    {
+      "id": "GDAM_2011-03-15",
+      "mainTitle": "機動戦士ガンダム",
+      "subTitle": "～ガンダム再び立つ！編～",
+      "startDate": "2011-03-15",
+      "endDate": "2011-04-15",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/gundam_ft",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=gundam_ft",
+      "workTitle": "機動戦士ガンダム",
+      "series": [],
+      "registeredAt": "2026-12-20",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ガンダムビッグソフビ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約35cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "シャアヘルメット＆マスクディスプレイ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約32cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ハロロングクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約50cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "モビルスーツどんぶり：シャア専用ザク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "直径約16cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "モビルスーツどんぶり：量産型ザク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "直径約16cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 3,
+          "productName": "モビルスーツどんぶり：グフ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "直径約16cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "マフラータオル：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "マフラータオル：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "マフラータオル：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約100cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "胸像バンク：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "胸像バンク：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "胸像バンク：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "胸像バンク：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "ハードカバーノート：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "ハードカバーノート：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "ハードカバーノート：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "ハードカバーノート：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約15cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "ちび：アムロ",
           "subTitle": "きゅんキャラ",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約6.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "ちび：シャア",
+          "subTitle": "きゅんキャラ",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約6.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "ちび：セイラ",
+          "subTitle": "きゅんキャラ",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約6.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "ちび：ララァ",
+          "subTitle": "きゅんキャラ",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約6.5cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 5,
+          "productName": "ちび：キャスバル",
+          "subTitle": "きゅんキャラ",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約6.5cm"
+        },
+        {
+          "prizeName": "ラストワン賞",
+          "sortOrder": 900,
+          "branchNo": 1,
+          "productName": "ハロどんぶり レンゲ付き",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "直径約16cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ガンダムビッグソフビ メタリックカラーver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約35cm"
+        }
+      ]
+    },
+    {
+      "id": "OPI_2011-03-14",
+      "mainTitle": "ワンピース",
+      "subTitle": "～マリンフォード最終決戦編～",
+      "startDate": "2011-03-14",
+      "endDate": "2011-04-14",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/onep6",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=onep6",
+      "workTitle": "ONE PIECE",
+      "series": [],
+      "registeredAt": "2026-12-20",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "シャンクスフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約26.5cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ミホークフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約27cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "ルフィフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約13cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "スポーツタオル：ルフィ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "スポーツタオル：エース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "カードスタンドフィギュア：ルフィ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "カードスタンドフィギュア：エース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "カードスタンドフィギュア：キッド",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 4,
+          "productName": "カードスタンドフィギュア：ロー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "湯のみ：エース＆ルフィ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "湯のみ：海軍",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "湯のみ：チョッパー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "湯のみ：王下七武海",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 5,
+          "productName": "湯のみ：白ひげ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "見開きメモ帳：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "A6"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "見開きメモ帳：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "A6"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "見開きメモ帳：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "A6"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "見開きメモ帳：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "A6"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "デザインストラップ：エース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "デザインストラップ：白ひげ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "デザインストラップ：シャンクス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "デザインストラップ：バギー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "シャンクスフィギュア～麦わらver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約26.5cm"
+        }
+      ]
+    },
+    {
+      "id": "MCRS_2011-02-28",
+      "mainTitle": "マクロスF",
+      "subTitle": "～歌姫コレクション～ ファーストステージ",
+      "startDate": "2011-02-28",
+      "endDate": "2011-03-28",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/ma-1st",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=ma-1st",
+      "workTitle": "超時空要塞マクロス",
+      "series": [
+        "マクロスF（フロンティア）"
+      ],
+      "registeredAt": "2026-12-20",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "舞妓ランカ プレミアムフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約20cm（頭頂部）"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "でかきゅんキャラ シェリル オルレアンver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約18cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "娘娘マグ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "直径約10cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "スポーツタオル",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "ストラップ「マクロスF～ギラサマver.～」",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約4.5cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：ランカ①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：ランカ②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：シェリル①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "きゅんキャラ「マクロスF～歌姫コレクション～」：シェリル②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "舞妓ランカ プレミアムフィギュア 天真爛漫ver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約20cm（頭頂部）"
+        }
+      ]
+    },
+    {
+      "id": "LUPIN-3_2011-02-21",
+      "mainTitle": "ルパン三世 2nd.Session",
+      "subTitle": "",
+      "startDate": "2011-02-21",
+      "endDate": "2011-03-21",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/lupin2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=lupin2",
+      "workTitle": "ルパン三世",
+      "series": [],
+      "registeredAt": "2026-12-20",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ルパン三世 BIGフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約24cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "次元大介 BIGフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約24cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "峰不二子 BIGフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約24cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "石川五ェ門 BIGフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約24cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "銭形警部 BIGフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約24cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "五ェ門ぶった斬りビルディングケース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約16cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "キューブブロックメモ：ルパン&次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "キューブブロックメモ：手配書",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "キューブブロックメモ：ルパン&不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全3種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "クールスタイルマグ：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "クールスタイルマグ：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "クールスタイルマグ：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "クールスタイルマグ：五ェ門",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 5,
+          "productName": "クールスタイルマグ：銭形",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "高さ約9cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "プレートストラップ&ネックピース：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "ネックピース全長約45cm、アクリルプレート部分約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 2,
+          "productName": "プレートストラップ&ネックピース：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "ネックピース全長約45cm、アクリルプレート部分約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 3,
+          "productName": "プレートストラップ&ネックピース：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "ネックピース全長約45cm、アクリルプレート部分約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 4,
+          "productName": "プレートストラップ&ネックピース：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "ネックピース全長約45cm、アクリルプレート部分約4.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 5,
+          "productName": "プレートストラップ&ネックピース：⑤",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "ネックピース全長約45cm、アクリルプレート部分約4.5cm"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 1,
+          "productName": "スリーポケットファイル&シール：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "クリアファイル A4サイズ、ステッカー ポストカードサイズ"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 2,
+          "productName": "スリーポケットファイル&シール：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "クリアファイル A4サイズ、ステッカー ポストカードサイズ"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 3,
+          "productName": "スリーポケットファイル&シール：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "クリアファイル A4サイズ、ステッカー ポストカードサイズ"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 4,
+          "productName": "スリーポケットファイル&シール：五ェ門",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "クリアファイル A4サイズ、ステッカー ポストカードサイズ"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 5,
+          "productName": "スリーポケットファイル&シール：銭形",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "クリアファイル A4サイズ、ステッカー ポストカードサイズ"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 1,
+          "productName": "ルパン三世 デスクトップフィギュア：ルパン",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 2,
+          "productName": "ルパン三世 デスクトップフィギュア：次元",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 3,
+          "productName": "ルパン三世 デスクトップフィギュア：不二子",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 4,
+          "productName": "ルパン三世 デスクトップフィギュア：五ェ門",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 5,
+          "productName": "ルパン三世 デスクトップフィギュア：銭形",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ルパン&モデルカー レッドver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "ヨコ約35cm"
+        }
+      ]
+    },
+    {
+      "id": "OPI_2011-02-14",
+      "mainTitle": "きゅんキャラわーるど ワンピース",
+      "subTitle": "",
+      "startDate": "2011-02-14",
+      "endDate": "2011-03-14",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/onep_kyun_1",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=onep_kyun_1",
+      "workTitle": "ONE PIECE",
+      "series": [],
+      "registeredAt": "2026-12-20",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "でかきゅんキャラ「わたあめチョッパー」",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約18cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "ルフィ～シャボンディ諸島ver.～",
+          "subTitle": "",
           "imageUrl": "",
           "productLink": "",
           "info": "全1種",
@@ -404,19 +1778,19 @@
           "prizeName": "C賞",
           "sortOrder": 3,
           "branchNo": 1,
-          "productName": "ブラック羽川",
-          "subTitle": "きゅんキャラ",
+          "productName": "ゾロ～シャボンディ諸島ver.～",
+          "subTitle": "",
           "imageUrl": "",
           "productLink": "",
           "info": "全1種",
-          "size": "全高約7cm"
+          "size": "全高約10cm"
         },
         {
           "prizeName": "D賞",
           "sortOrder": 4,
           "branchNo": 1,
-          "productName": "神原駿河",
-          "subTitle": "きゅんキャラ",
+          "productName": "ナミ～シャボンディ諸島ver.～",
+          "subTitle": "",
           "imageUrl": "",
           "productLink": "",
           "info": "全1種",
@@ -426,8 +1800,8 @@
           "prizeName": "E賞",
           "sortOrder": 5,
           "branchNo": 1,
-          "productName": "八九寺真宵",
-          "subTitle": "きゅんキャラ",
+          "productName": "ウソップ～シャボンディ諸島ver.～",
+          "subTitle": "",
           "imageUrl": "",
           "productLink": "",
           "info": "全1種",
@@ -437,8 +1811,8 @@
           "prizeName": "F賞",
           "sortOrder": 6,
           "branchNo": 1,
-          "productName": "千石撫子",
-          "subTitle": "きゅんキャラ",
+          "productName": "サンジ～シャボンディ諸島ver.～",
+          "subTitle": "",
           "imageUrl": "",
           "productLink": "",
           "info": "全1種",
@@ -448,144 +1822,479 @@
           "prizeName": "G賞",
           "sortOrder": 7,
           "branchNo": 1,
-          "productName": "忍野忍",
-          "subTitle": "きゅんキャラ",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全1種",
-          "size": "全高約7cm"
-        },
-        {
-          "prizeName": "H賞",
-          "sortOrder": 8,
-          "branchNo": 1,
-          "productName": "あららぎペン",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全1種",
-          "size": "全高約15cm"
-        },
-        {
-          "prizeName": "I賞",
-          "sortOrder": 9,
-          "branchNo": 1,
-          "productName": "ピンズセット：①",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全2種",
-          "size": "たて約3.5cm"
-        },
-        {
-          "prizeName": "I賞",
-          "sortOrder": 9,
-          "branchNo": 2,
-          "productName": "ピンズセット：②",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全2種",
-          "size": "たて約3.5cm"
-        },
-        {
-          "prizeName": "J賞",
-          "sortOrder": 10,
-          "branchNo": 1,
-          "productName": "クリアファイル【3枚セット】：①",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全3種",
-          "size": "A4"
-        },
-        {
-          "prizeName": "J賞",
-          "sortOrder": 10,
-          "branchNo": 2,
-          "productName": "クリアファイル【3枚セット】：②",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全3種",
-          "size": "A4"
-        },
-        {
-          "prizeName": "J賞",
-          "sortOrder": 10,
-          "branchNo": 3,
-          "productName": "クリアファイル【3枚セット】：③",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全3種",
-          "size": "A4"
-        },
-        {
-          "prizeName": "K賞",
-          "sortOrder": 11,
-          "branchNo": 1,
-          "productName": "ストラップ：①",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全4種",
-          "size": "全高約6.5cm（マスコット部分）"
-        },
-        {
-          "prizeName": "K賞",
-          "sortOrder": 11,
-          "branchNo": 2,
-          "productName": "ストラップ：②",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全4種",
-          "size": "全高約6.5cm（マスコット部分）"
-        },
-        {
-          "prizeName": "K賞",
-          "sortOrder": 11,
-          "branchNo": 3,
-          "productName": "ストラップ：③",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全4種",
-          "size": "全高約6.5cm（マスコット部分）"
-        },
-        {
-          "prizeName": "K賞",
-          "sortOrder": 11,
-          "branchNo": 4,
-          "productName": "ストラップ：④",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全4種",
-          "size": "全高約6.5cm（マスコット部分）"
-        },
-        {
-          "prizeName": "ラストワン賞",
-          "sortOrder": 900,
-          "branchNo": 1,
-          "productName": "オリジナルポスター",
-          "subTitle": "",
-          "imageUrl": "",
-          "productLink": "",
-          "info": "全1種",
-          "size": "A1"
-        },
-        {
-          "prizeName": "ダブルチャンスキャンペーン",
-          "sortOrder": 901,
-          "branchNo": 1,
-          "productName": "ファイヤーシスターズ きゅんキャラセット",
+          "productName": "ロビン～シャボンディ諸島ver.～",
           "subTitle": "",
           "imageUrl": "",
           "productLink": "",
           "info": "全1種",
           "size": "全高約10cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "フランキー～シャボンディ諸島ver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "ブルック～シャボンディ諸島ver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "J賞",
+          "sortOrder": 10,
+          "branchNo": 1,
+          "productName": "チョッパー～シャボンディ諸島ver.～",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 1,
+          "productName": "グラス：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 2,
+          "productName": "グラス：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 3,
+          "productName": "グラス：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "K賞",
+          "sortOrder": 11,
+          "branchNo": 4,
+          "productName": "グラス：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全高約10cm"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 1,
+          "productName": "ちびきゅんキャラ「ワンピース」：ルフィ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 2,
+          "productName": "ちびきゅんキャラ「ワンピース」：エース",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 3,
+          "productName": "ちびきゅんキャラ「ワンピース」：シャンクス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 4,
+          "productName": "ちびきゅんキャラ「ワンピース」：アルビダ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 5,
+          "productName": "ちびきゅんキャラ「ワンピース」：バギー",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "L賞",
+          "sortOrder": 12,
+          "branchNo": 6,
+          "productName": "ちびきゅんキャラ「ワンピース」：ミホーク",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全6種",
+          "size": "全高約7cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "でかきゅんｷｬﾗ「わたあめチョッパー」ファンシーカラーver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全高約18cm"
+        }
+      ]
+    },
+    {
+      "id": "MONHUN_2011-01-25",
+      "mainTitle": "モンスターハンターポータブル 3rd",
+      "subTitle": "",
+      "startDate": "2011-01-25",
+      "endDate": "2011-02-25",
+      "thumbnail": "",
+      "thumbnailLabel": "",
+      "officialUrl": "https://1kuji.com/products/mhp3rd",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=mhp3rd",
+      "workTitle": "モンスターハンター",
+      "series": [],
+      "registeredAt": "2026-12-20",
+      "prizes": [
+        {
+          "prizeName": "A賞",
+          "sortOrder": 1,
+          "branchNo": 1,
+          "productName": "ハンティングトロフィ ジンオウガ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約18cm"
+        },
+        {
+          "prizeName": "B賞",
+          "sortOrder": 2,
+          "branchNo": 1,
+          "productName": "受付嬢コノハフィギュア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約18cm"
+        },
+        {
+          "prizeName": "C賞",
+          "sortOrder": 3,
+          "branchNo": 1,
+          "productName": "アイルーダルマクッション",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約30cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 1,
+          "productName": "オトモアイルーフィギュア：レウスネコシリーズ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "D賞",
+          "sortOrder": 4,
+          "branchNo": 2,
+          "productName": "オトモアイルーフィギュア：ユクモノネコシリーズ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全2種",
+          "size": "全長約9cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 1,
+          "productName": "湯のみ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 2,
+          "productName": "湯のみ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 3,
+          "productName": "湯のみ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約10cm"
+        },
+        {
+          "prizeName": "E賞",
+          "sortOrder": 5,
+          "branchNo": 4,
+          "productName": "湯のみ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "高さ約10cm"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 1,
+          "productName": "剥ぎ取りシート＆クリアファイル：ジンオウガ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "剥ぎ取りシートA5サイズ、クリアファイルA4サイズ"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 2,
+          "productName": "剥ぎ取りシート＆クリアファイル：リオレウス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "剥ぎ取りシートA5サイズ、クリアファイルA4サイズ"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 3,
+          "productName": "剥ぎ取りシート＆クリアファイル：リオレイア",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "剥ぎ取りシートA5サイズ、クリアファイルA4サイズ"
+        },
+        {
+          "prizeName": "F賞",
+          "sortOrder": 6,
+          "branchNo": 4,
+          "productName": "剥ぎ取りシート＆クリアファイル：ティガレックス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "剥ぎ取りシートA5サイズ、クリアファイルA4サイズ"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 1,
+          "productName": "手ぬぐい：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 2,
+          "productName": "手ぬぐい：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 3,
+          "productName": "手ぬぐい：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "G賞",
+          "sortOrder": 7,
+          "branchNo": 4,
+          "productName": "手ぬぐい：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約90cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 1,
+          "productName": "モンハン大判根付：ジンオウガ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 2,
+          "productName": "モンハン大判根付：リオレウス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 3,
+          "productName": "モンハン大判根付：ティガレックス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 4,
+          "productName": "モンハン大判根付：アオアシラ",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "H賞",
+          "sortOrder": 8,
+          "branchNo": 5,
+          "productName": "モンハン大判根付：ベリオロス",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全5種",
+          "size": "全長約7cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 1,
+          "productName": "剥ぎ取りメモ：①",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 2,
+          "productName": "剥ぎ取りメモ：②",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 3,
+          "productName": "剥ぎ取りメモ：③",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9.5cm"
+        },
+        {
+          "prizeName": "I賞",
+          "sortOrder": 9,
+          "branchNo": 4,
+          "productName": "剥ぎ取りメモ：④",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全4種",
+          "size": "全長約9.5cm"
+        },
+        {
+          "prizeName": "ダブルチャンスキャンペーン",
+          "sortOrder": 901,
+          "branchNo": 1,
+          "productName": "ハンティングトロフィ ジンオウガダブルチャンスカラーver.",
+          "subTitle": "",
+          "imageUrl": "",
+          "productLink": "",
+          "info": "全1種",
+          "size": "全長約18cm"
         }
       ]
     },
@@ -598,11 +2307,12 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/gurren-lagann",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=gurren-lagann",
       "workTitle": "天元突破グレンラガン",
       "series": [
         "劇場版 天元突破グレンラガン"
       ],
-      "registeredAt": "",
+      "registeredAt": "2026-12-11",
       "prizes": [
         {
           "prizeName": "ダブルチャンスキャンペーン",
@@ -626,6 +2336,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/kapi_happy_vd",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=kapi_happy_vd",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-12-10",
@@ -828,6 +2539,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/cheb",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=cheb",
       "workTitle": "チェブラーシカ",
       "series": [],
       "registeredAt": "2026-12-10",
@@ -975,6 +2687,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/natume4",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=natume4",
       "workTitle": "夏目友人帳",
       "series": [],
       "registeredAt": "2026-12-10",
@@ -1177,6 +2890,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/pbw",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=pbw",
       "workTitle": "ポケットモンスター",
       "series": [],
       "registeredAt": "2026-12-10",
@@ -1401,6 +3115,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/lucky_star2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=lucky_star2",
       "workTitle": "らき☆すた",
       "series": [],
       "registeredAt": "2026-12-10",
@@ -1669,6 +3384,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/rider_ooo",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=rider_ooo",
       "workTitle": "仮面ライダーシリーズ",
       "series": [],
       "registeredAt": "2026-12-10",
@@ -1904,6 +3620,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/hagane",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=hagane",
       "workTitle": "鋼の錬金術師",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -2128,6 +3845,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/cho-birth",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=cho-birth",
       "workTitle": "ONE PIECE",
       "series": [
         "チョッパー コレクション"
@@ -2398,6 +4116,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/haruhi",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=haruhi",
       "workTitle": "涼宮ハルヒシリーズ",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -2644,6 +4363,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/keion_kyun",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=keion_kyun",
       "workTitle": "けいおん！",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -2868,6 +4588,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/nisioisin",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=nisioisin",
       "workTitle": "西尾維新アニメプロジェクト",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -3070,6 +4791,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/harry",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=harry",
       "workTitle": "ハリー・ポッター",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -3206,6 +4928,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/onep5",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=onep5",
       "workTitle": "ONE PIECE",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -3430,6 +5153,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/evacom-3",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=evacom-3",
       "workTitle": "新世紀エヴァンゲリオン",
       "series": [
         "ヱヴァンゲリヲン新劇場版"
@@ -3634,6 +5358,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/natume3",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=natume3",
       "workTitle": "夏目友人帳",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -3858,6 +5583,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/fafa",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=fafa",
       "workTitle": "ファーファ",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -4038,6 +5764,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/sh10",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=sh10",
       "workTitle": "スティッチ",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -4251,6 +5978,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/kapi-torikkyu",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=kapi-torikkyu",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -4420,6 +6148,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/airu",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=airu",
       "workTitle": "モンスターハンター",
       "series": [
         "アイルーシリーズ"
@@ -4646,6 +6375,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/mori_rira",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=mori_rira",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -4859,6 +6589,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/nanoha",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=nanoha",
       "workTitle": "魔法少女リリカルなのは",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -5160,6 +6891,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/gloomy-sweets",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=gloomy-sweets",
       "workTitle": "いたずらぐまのグル～ミ～",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -5266,7 +6998,7 @@
       ]
     },
     {
-      "id": "MCRS-F_2010-08-17",
+      "id": "MCRS_2010-08-17",
       "mainTitle": "劇場版マクロスＦ",
       "subTitle": "～イツワリノウタヒメ～ ギラサマアンコール！！",
       "startDate": "2010-08-17",
@@ -5274,9 +7006,10 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/maf2_encore",
-      "workTitle": "マクロスF（フロンティア）",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=maf2_encore",
+      "workTitle": "超時空要塞マクロス",
       "series": [
-        "劇場版マクロスF"
+        "マクロスF（フロンティア）"
       ],
       "registeredAt": "2026-12-05",
       "prizes": [
@@ -5500,6 +7233,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/onep4",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=onep4",
       "workTitle": "ONE PIECE",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -5768,6 +7502,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/dbkai_ks",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=dbkai_ks",
       "workTitle": "ドラゴンボール",
       "series": [
         "ドラゴンボール改"
@@ -6148,6 +7883,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/riderw_bt",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=riderw_bt",
       "workTitle": "仮面ライダーシリーズ",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -6383,6 +8119,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/kapi_honya",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=kapi_honya",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -6541,6 +8278,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/kapi_okashi2010",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=kapi_okashi2010",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -6754,6 +8492,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/lupin",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=lupin",
       "workTitle": "ルパン三世",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -7077,6 +8816,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/odoru",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=odoru",
       "workTitle": "踊る大捜査線",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -7257,6 +8997,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/fujiko",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=fujiko",
       "workTitle": "藤子・Ｆ・不二雄キャラクターズ",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -7481,6 +9222,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/kapi_5th-01",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=kapi_5th-01",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -7672,6 +9414,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/evacom2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=evacom2",
       "workTitle": "新世紀エヴァンゲリオン",
       "series": [
         "ヱヴァンゲリヲン新劇場版"
@@ -7821,6 +9564,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/onepfilm_2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=onepfilm_2",
       "workTitle": "ONE PIECE",
       "series": [],
       "registeredAt": "2026-12-05",
@@ -8100,6 +9844,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/inazuma",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=inazuma",
       "workTitle": "イナズマイレブン",
       "series": [],
       "registeredAt": "2026-11-26",
@@ -8192,6 +9937,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/jojo_dai5bu",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=jojo_dai5bu",
       "workTitle": "ジョジョの奇妙な冒険",
       "series": [
         "第五部 黄金の風"
@@ -8418,6 +10164,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/Gachapin_MukkU2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=Gachapin_MukkU2",
       "workTitle": "ガチャピン・ムック",
       "series": [],
       "registeredAt": "2026-11-24",
@@ -8620,6 +10367,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/geass2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=geass2",
       "workTitle": "コードギアス反逆のルルーシュ",
       "series": [
         "コードギアス反逆のルルーシュR2"
@@ -8857,6 +10605,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/natume2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=natume2",
       "workTitle": "夏目友人帳",
       "series": [],
       "registeredAt": "2026-11-24",
@@ -9059,6 +10808,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/bonjour_rira",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=bonjour_rira",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-11-24",
@@ -9272,6 +11022,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/precure",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=precure",
       "workTitle": "プリキュア",
       "series": [
         "ハートキャッチプリキュア！"
@@ -9424,7 +11175,7 @@
       ]
     },
     {
-      "id": "MCRS-F_2010-03-05",
+      "id": "MCRS_2010-03-05",
       "mainTitle": "劇場版マクロスF",
       "subTitle": "～イツワリノウタヒメ～",
       "startDate": "2010-03-05",
@@ -9432,9 +11183,10 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/ma2",
-      "workTitle": "マクロスF（フロンティア）",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=ma2",
+      "workTitle": "超時空要塞マクロス",
       "series": [
-        "劇場版マクロスF"
+        "マクロスF（フロンティア）"
       ],
       "registeredAt": "2026-11-24",
       "prizes": [
@@ -9669,6 +11421,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/eva4",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=eva4",
       "workTitle": "新世紀エヴァンゲリオン",
       "series": [
         "ヱヴァンゲリヲン新劇場版"
@@ -9928,6 +11681,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/chotwo",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=chotwo",
       "workTitle": "ONE PIECE",
       "series": [
         "チョッパー コレクション"
@@ -10132,6 +11886,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/dbkai_taiketsuhen",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=dbkai_taiketsuhen",
       "workTitle": "ドラゴンボール",
       "series": [
         "ドラゴンボール改"
@@ -10347,6 +12102,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/riderw",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=riderw",
       "workTitle": "仮面ライダーシリーズ",
       "series": [],
       "registeredAt": "2026-11-21",
@@ -10549,6 +12305,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/keshikasu",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=keshikasu",
       "workTitle": "ケシカスくん",
       "series": [],
       "registeredAt": "2026-11-21",
@@ -10685,6 +12442,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/keion",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=keion",
       "workTitle": "けいおん！",
       "series": [],
       "registeredAt": "2026-11-21",
@@ -10909,6 +12667,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/jo",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=jo",
       "workTitle": "ジョジョの奇妙な冒険",
       "series": [
         "第四部 ダイヤモンドは砕けない"
@@ -11091,6 +12850,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/natumet",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=natumet",
       "workTitle": "夏目友人帳",
       "series": [],
       "registeredAt": "2026-11-21",
@@ -11227,6 +12987,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/gundam30th",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=gundam30th",
       "workTitle": "機動戦士ガンダム",
       "series": [],
       "registeredAt": "2026-11-21",
@@ -11495,6 +13256,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/cw3",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=cw3",
       "workTitle": "クローズ＆WORST",
       "series": [],
       "registeredAt": "2026-11-20",
@@ -11719,6 +13481,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/mame2",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=mame2",
       "workTitle": "豆しば",
       "series": [],
       "registeredAt": "2026-11-20",
@@ -11902,7 +13665,7 @@
       ]
     },
     {
-      "id": "MCRS-F_2009-10-12",
+      "id": "MCRS_2009-10-12",
       "mainTitle": "マクロスF（フロンティア）",
       "subTitle": "～超時空アンコール!!～",
       "startDate": "2009-10-12",
@@ -11910,8 +13673,11 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/me14",
-      "workTitle": "マクロスF（フロンティア）",
-      "series": [],
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=me14",
+      "workTitle": "超時空要塞マクロス",
+      "series": [
+        "マクロスF（フロンティア）"
+      ],
       "registeredAt": "2026-11-20",
       "prizes": [
         {
@@ -12123,6 +13889,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/137",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=137",
       "workTitle": "新世紀エヴァンゲリオン",
       "series": [
         "ヱヴァンゲリヲン新劇場版"
@@ -12316,6 +14083,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/lucky_star",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=lucky_star",
       "workTitle": "らき☆すた",
       "series": [],
       "registeredAt": "2026-11-20",
@@ -12518,6 +14286,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/sth",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=sth",
       "workTitle": "スティッチ",
       "series": [],
       "registeredAt": "2026-11-10",
@@ -12731,6 +14500,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/rira_yo",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=rira_yo",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-11-10",
@@ -12944,6 +14714,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/kapi_s",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=kapi_s",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-11-10",
@@ -13135,6 +14906,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/monhan",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=monhan",
       "workTitle": "モンスターハンター",
       "series": [],
       "registeredAt": "2026-11-10",
@@ -13359,6 +15131,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/dbkai",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=dbkai",
       "workTitle": "ドラゴンボール",
       "series": [
         "ドラゴンボール改"
@@ -13607,6 +15380,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/117",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=117",
       "workTitle": "仮面ライダーシリーズ",
       "series": [],
       "registeredAt": "2026-11-09",
@@ -13809,6 +15583,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/toloveru",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=toloveru",
       "workTitle": "To LOVEる-とらぶる-",
       "series": [],
       "registeredAt": "2026-11-09",
@@ -14011,6 +15786,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/109",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=109",
       "workTitle": "ケロロ軍曹",
       "series": [],
       "registeredAt": "2026-11-09",
@@ -14213,6 +15989,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/naru",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=naru",
       "workTitle": "NARUTO-ナルト-",
       "series": [
         "NARUTO-ナルト- 疾風伝"
@@ -14417,6 +16194,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/100",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=100",
       "workTitle": "ガチャピン・ムック",
       "series": [],
       "registeredAt": "2026-11-09",
@@ -14586,6 +16364,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/j3",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=j3",
       "workTitle": "ジョジョの奇妙な冒険",
       "series": [
         "第四部 ダイヤモンドは砕けない"
@@ -14768,6 +16547,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/91",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=91",
       "workTitle": "豆しば",
       "series": [],
       "registeredAt": "2026-11-01",
@@ -14915,6 +16695,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/90",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=90",
       "workTitle": "クローズ＆WORST",
       "series": [],
       "registeredAt": "2026-11-01",
@@ -15161,6 +16942,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/86",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=86",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-11-01",
@@ -15352,6 +17134,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/79",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=79",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-11-01",
@@ -15458,7 +17241,7 @@
       ]
     },
     {
-      "id": "MCRS-F_2009-03-27",
+      "id": "MCRS_2009-03-27",
       "mainTitle": "マクロスF（フロンティア）",
       "subTitle": "",
       "startDate": "2009-03-27",
@@ -15466,8 +17249,11 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/77",
-      "workTitle": "マクロスF（フロンティア）",
-      "series": [],
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=77",
+      "workTitle": "超時空要塞マクロス",
+      "series": [
+        "マクロスF（フロンティア）"
+      ],
       "registeredAt": "2026-11-01",
       "prizes": [
         {
@@ -15492,6 +17278,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/89",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=89",
       "workTitle": "ドラゴンボール",
       "series": [
         "ドラゴンボールZ"
@@ -15707,6 +17494,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/85",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=85",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-11-01",
@@ -15876,6 +17664,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/84",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=84",
       "workTitle": "ドラえもん",
       "series": [],
       "registeredAt": "2026-11-01",
@@ -16056,6 +17845,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/73",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=73",
       "workTitle": "ドラゴンボール",
       "series": [
         "ドラゴンボールZ"
@@ -16260,6 +18050,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/71",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=71",
       "workTitle": "ONE PIECE",
       "series": [],
       "registeredAt": "2026-10-30",
@@ -16451,6 +18242,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/72",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=72",
       "workTitle": "仮面ライダーシリーズ",
       "series": [],
       "registeredAt": "2026-10-30",
@@ -16686,6 +18478,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/65",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=65",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-10-30",
@@ -16844,6 +18637,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/69",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=69",
       "workTitle": "ドラゴンボール",
       "series": [
         "ドラゴンボールZ"
@@ -16938,6 +18732,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/63",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=63",
       "workTitle": "コードギアス反逆のルルーシュ",
       "series": [
         "コードギアス反逆のルルーシュR2"
@@ -16966,6 +18761,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/67",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=67",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-10-29",
@@ -17102,6 +18898,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/64",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=64",
       "workTitle": "機動戦士ガンダム",
       "series": [],
       "registeredAt": "2026-10-29",
@@ -17282,6 +19079,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/59",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=59",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-10-29",
@@ -17473,6 +19271,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/61",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=61",
       "workTitle": "ウルトラマンシリーズ",
       "series": [],
       "registeredAt": "2026-10-29",
@@ -17719,6 +19518,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/51",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=51",
       "workTitle": "クローズ＆WORST",
       "series": [],
       "registeredAt": "2026-10-29",
@@ -17954,6 +19754,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/62",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=62",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-10-26",
@@ -18134,6 +19935,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/55",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=55",
       "workTitle": "ゲゲゲの鬼太郎",
       "series": [],
       "registeredAt": "2026-10-26",
@@ -18347,6 +20149,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/60",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=60",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-10-26",
@@ -18549,6 +20352,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/52",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=52",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-10-25",
@@ -18652,6 +20456,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/53",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=53",
       "workTitle": "ドラゴンボール",
       "series": [],
       "registeredAt": "2026-10-25",
@@ -18832,6 +20637,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/49",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=49",
       "workTitle": "ONE PIECE",
       "series": [],
       "registeredAt": "2026-10-25",
@@ -19045,6 +20851,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/44",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=44",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-10-24",
@@ -19214,6 +21021,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/39",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=39",
       "workTitle": "ゲゲゲの鬼太郎",
       "series": [],
       "registeredAt": "2026-10-23",
@@ -19339,6 +21147,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/38",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=38",
       "workTitle": "機動戦士ガンダム",
       "series": [
         "機動戦士ガンダム00"
@@ -19543,6 +21352,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/5",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=5",
       "workTitle": "カピバラさん",
       "series": [],
       "registeredAt": "2026-10-19",
@@ -19712,6 +21522,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/8",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=8",
       "workTitle": "リラックマ",
       "series": [],
       "registeredAt": "2026-10-16",
@@ -19826,6 +21637,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/6",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=6",
       "workTitle": "ドラえもん",
       "series": [
         "映画ドラえもん"
@@ -19997,6 +21809,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/4",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=4",
       "workTitle": "ウルトラマンシリーズ",
       "series": [
         "ウルトラ怪獣"
@@ -20124,6 +21937,7 @@
       "thumbnail": "",
       "thumbnailLabel": "",
       "officialUrl": "https://1kuji.com/products/10",
+      "shopListUrl": "https://1kuji.com/shop_lists?product_id=10",
       "workTitle": "ドラゴンボール",
       "series": [
         "ドラゴンボールZ"
@@ -20311,9 +22125,31 @@
   ],
   "works": [
     {
+      "name": "AKB48",
+      "kana": "えーけーびー48",
+      "aliases": [],
+      "series": [
+        "AKB0048"
+      ]
+    },
+    {
       "name": "Angel Beats!",
       "kana": "えんじぇるびーつ",
       "aliases": [],
+      "series": []
+    },
+    {
+      "name": "BIGBANG",
+      "kana": "びっぐばん",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "Disney",
+      "kana": "でぃずにー",
+      "aliases": [
+        "ウォルト・ディズニー"
+      ],
       "series": []
     },
     {
@@ -20321,7 +22157,7 @@
       "kana": "ふぇいと",
       "aliases": [],
       "series": [
-        "劇場版Fate"
+        "プリズマ☆イリヤ"
       ]
     },
     {
@@ -20332,6 +22168,12 @@
         "はんはん",
         "ハンハン"
       ],
+      "series": []
+    },
+    {
+      "name": "IS＜インフィニット・ストラトス＞",
+      "kana": "いんふぃにっとすとらとす",
+      "aliases": [],
       "series": []
     },
     {
@@ -20365,11 +22207,39 @@
       "series": []
     },
     {
+      "name": "TYPE-MOON",
+      "kana": "たいぷむーん",
+      "aliases": [],
+      "series": []
+    },
+    {
       "name": "To LOVEる-とらぶる-",
       "kana": "とらぶる",
       "aliases": [
         "トラブル",
         "trouble"
+      ],
+      "series": []
+    },
+    {
+      "name": "WORKING′!!",
+      "kana": "わーきんぐ",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "『テイルズ オブ』シリーズ",
+      "kana": "ているずおぶしりーず",
+      "aliases": [
+        "テイルズ オブ"
+      ],
+      "series": []
+    },
+    {
+      "name": "あの日見た花の名前を僕達はまだ知らない。",
+      "kana": "あのひみたはなのなまえをぼくたちはまだしらない",
+      "aliases": [
+        "あの花"
       ],
       "series": []
     },
@@ -20382,6 +22252,15 @@
       "series": []
     },
     {
+      "name": "うたの☆プリンスさまっ♪",
+      "kana": "うたのぷりんすさまっ",
+      "aliases": [
+        "うたプリ",
+        "マジLOVE"
+      ],
+      "series": []
+    },
+    {
       "name": "けいおん！",
       "kana": "けいおん",
       "aliases": [
@@ -20390,6 +22269,18 @@
       "series": [
         "けいおん！！"
       ]
+    },
+    {
+      "name": "ささみさん@がんばらない",
+      "kana": "ささみさんがんばらない",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "しろくまカフェ",
+      "kana": "しろくまかふぇ",
+      "aliases": [],
+      "series": []
     },
     {
       "name": "すーぱーそに子",
@@ -20419,6 +22310,20 @@
       ]
     },
     {
+      "name": "にゃんこ大戦争",
+      "kana": "にゃんこ大戦争",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "はじめの一歩",
+      "kana": "はじめのいっぽ",
+      "aliases": [
+        "一歩"
+      ],
+      "series": []
+    },
+    {
       "name": "ひぐらしのなく頃に",
       "kana": "ひぐらしのなくころに",
       "aliases": [],
@@ -20431,11 +22336,23 @@
       "series": []
     },
     {
+      "name": "ゆるゆり♪♪",
+      "kana": "ゆるゆり",
+      "aliases": [],
+      "series": []
+    },
+    {
       "name": "らき☆すた",
       "kana": "らきすた",
       "aliases": [
         "rakisuta"
       ],
+      "series": []
+    },
+    {
+      "name": "アイカツ！",
+      "kana": "あいかつ",
+      "aliases": [],
       "series": []
     },
     {
@@ -20445,6 +22362,20 @@
         "アイマス"
       ],
       "series": []
+    },
+    {
+      "name": "アクセル・ワールド",
+      "kana": "あくせるわーるど",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "アマガミ",
+      "kana": "あまがみ",
+      "aliases": [],
+      "series": [
+        "アマガミSS"
+      ]
     },
     {
       "name": "イナズマイレブン",
@@ -20488,6 +22419,14 @@
       "aliases": [
         "ガチャピン",
         "ムック"
+      ],
+      "series": []
+    },
+    {
+      "name": "ガールズ&パンツァー",
+      "kana": "がーるずあんどぱんつぁー",
+      "aliases": [
+        "ガルパン"
       ],
       "series": []
     },
@@ -20544,20 +22483,32 @@
         "Code Geass"
       ],
       "series": [
-        "コードギアス反逆のルルーシュR2"
+        "コードギアス反逆のルルーシュR2",
+        "亡国のアキト"
       ]
+    },
+    {
+      "name": "シュタインズ・ゲート",
+      "kana": "しゅたいんずげーと",
+      "aliases": [
+        "シュタゲ"
+      ],
+      "series": []
     },
     {
       "name": "ジョジョの奇妙な冒険",
       "kana": "じょじょのきみょうなぼうけん",
       "aliases": [
         "ジョジョ",
-        "jojo"
+        "jojo",
+        "スティール・ボール・ラン"
       ],
       "series": [
+        "アニバーサリーズ",
         "第三部 スターダストクルセイダース",
         "第四部 ダイヤモンドは砕けない",
-        "第五部 黄金の風"
+        "第五部 黄金の風",
+        "Part7 スティール・ボール・ラン"
       ]
     },
     {
@@ -20575,11 +22526,45 @@
       "series": []
     },
     {
+      "name": "ソードアート・オンライン",
+      "kana": "そーどあーとおんらいん",
+      "aliases": [
+        "SAO"
+      ],
+      "series": []
+    },
+    {
       "name": "チェブラーシカ",
       "kana": "ちぇぶらーしか",
       "aliases": [
         "Cheburashka"
       ],
+      "series": []
+    },
+    {
+      "name": "テニスの王子様",
+      "kana": "てにすのおうじさま",
+      "aliases": [
+        "テニプリ",
+        "テニヌ"
+      ],
+      "series": [
+        "新テニスの王子様"
+      ]
+    },
+    {
+      "name": "トイ・ストーリー",
+      "kana": "といすとーりー",
+      "aliases": [
+        "ウッディ",
+        "バズ"
+      ],
+      "series": []
+    },
+    {
+      "name": "トリコ",
+      "kana": "とりこ",
+      "aliases": [],
       "series": []
     },
     {
@@ -20622,6 +22607,32 @@
       "series": []
     },
     {
+      "name": "パズル&ドラゴンズ",
+      "kana": "ぱずるあんどどらごんず",
+      "aliases": [
+        "パズドラ",
+        "puzzle"
+      ],
+      "series": []
+    },
+    {
+      "name": "パンティ＆ストッキングwithガーターベルト",
+      "kana": "ぱんてぃあんどすとっきんぐうぃずがーたーべると",
+      "aliases": [
+        "ストッキング",
+        "ガーターベルト"
+      ],
+      "series": []
+    },
+    {
+      "name": "ファイアボール",
+      "kana": "ふぁいあぼーる",
+      "aliases": [
+        "FIRE"
+      ],
+      "series": []
+    },
+    {
       "name": "ファーファ",
       "kana": "ふぁーふぁ",
       "aliases": [
@@ -20640,6 +22651,14 @@
       ]
     },
     {
+      "name": "ベルセルク",
+      "kana": "べるせるく",
+      "aliases": [
+        "berserk"
+      ],
+      "series": []
+    },
+    {
       "name": "ポケットモンスター",
       "kana": "ぽけっともんすたー",
       "aliases": [
@@ -20649,15 +22668,26 @@
       "series": []
     },
     {
-      "name": "マクロスF（フロンティア）",
-      "kana": "まくろすえふふろんてぃあ",
+      "name": "マギ",
+      "kana": "まぎ",
       "aliases": [
-        "Macross",
-        "劇場版マクロスF"
+        "MAGI"
       ],
-      "series": [
-        "劇場版マクロスF"
-      ]
+      "series": []
+    },
+    {
+      "name": "ミッキーマウス",
+      "kana": "みっきーまうす",
+      "aliases": [
+        "Mickey Mouse"
+      ],
+      "series": []
+    },
+    {
+      "name": "ムシブギョー",
+      "kana": "むしぶぎょー",
+      "aliases": [],
+      "series": []
     },
     {
       "name": "モンスターハンター",
@@ -20680,6 +22710,14 @@
       "series": []
     },
     {
+      "name": "ラブライブ！",
+      "kana": "らぶらいぶ",
+      "aliases": [
+        "love"
+      ],
+      "series": []
+    },
+    {
       "name": "リラックマ",
       "kana": "りらっくま",
       "aliases": [
@@ -20698,10 +22736,16 @@
       ]
     },
     {
+      "name": "ローゼンメイデン",
+      "kana": "ろーぜんめいでん",
+      "aliases": [],
+      "series": []
+    },
+    {
       "name": "仮面ライダーシリーズ",
       "kana": "かめんらいだーしりーず",
       "aliases": [
-        "仮面ライダーシリーズ",
+        "仮面ライダー",
         "Kamen Rider"
       ],
       "series": []
@@ -20724,12 +22768,51 @@
       "series": []
     },
     {
+      "name": "僕は友達が少ない",
+      "kana": "ぼくはともだちがすくない",
+      "aliases": [
+        "僕友",
+        "はがない"
+      ],
+      "series": []
+    },
+    {
+      "name": "刃牙シリーズ",
+      "kana": "ばきしりーず",
+      "aliases": [
+        "範馬刃牙"
+      ],
+      "series": [
+        "範馬刃牙"
+      ]
+    },
+    {
+      "name": "初音ミク",
+      "kana": "はつねみく",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "境界線上のホライゾン",
+      "kana": "きょうかいせんじょうのほらいぞん",
+      "aliases": [
+        "horizon"
+      ],
+      "series": []
+    },
+    {
       "name": "夏目友人帳",
       "kana": "なつめゆうじんちょう",
       "aliases": [
         "夏目",
         "なつめ"
       ],
+      "series": []
+    },
+    {
+      "name": "夏色キセキ",
+      "kana": "なついろきせき",
+      "aliases": [],
       "series": []
     },
     {
@@ -20741,11 +22824,26 @@
       ]
     },
     {
+      "name": "太鼓の達人",
+      "kana": "たいこのたつじん",
+      "aliases": [],
+      "series": []
+    },
+    {
       "name": "少年アシベ",
       "kana": "しょうねんあしべ",
       "aliases": [
         "アシベ",
         "ゴマちゃん"
+      ],
+      "series": []
+    },
+    {
+      "name": "戦国BASARA",
+      "kana": "せんごくばさら",
+      "aliases": [
+        "ばさら",
+        "BASARA"
       ],
       "series": []
     },
@@ -20762,6 +22860,20 @@
       ]
     },
     {
+      "name": "日常",
+      "kana": "にちじょう",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "暗殺教室",
+      "kana": "あんさつきょうしつ",
+      "aliases": [],
+      "series": [
+        "殺せんせー"
+      ]
+    },
+    {
       "name": "機動戦士ガンダム",
       "kana": "きどうせんしがんだむ",
       "aliases": [
@@ -20769,8 +22881,16 @@
         "GUNDAM"
       ],
       "series": [
-        "機動戦士ガンダム00"
+        "機動戦士ガンダム00",
+        "機動戦士ガンダムUC",
+        "SDガンダム"
       ]
+    },
+    {
+      "name": "武装神姫",
+      "kana": "ぶそうしんき",
+      "aliases": [],
+      "series": []
     },
     {
       "name": "涼宮ハルヒシリーズ",
@@ -20791,6 +22911,21 @@
         "偽物語",
         "猫物語"
       ]
+    },
+    {
+      "name": "羽海野チカの部屋",
+      "kana": "うみのちかのへや",
+      "aliases": [],
+      "series": []
+    },
+    {
+      "name": "艦隊これくしょん",
+      "kana": "かんたいこれくしょん",
+      "aliases": [
+        "艦これ",
+        "かんこれ"
+      ],
+      "series": []
     },
     {
       "name": "藤子・Ｆ・不二雄キャラクターズ",
@@ -20818,6 +22953,19 @@
       "series": []
     },
     {
+      "name": "超時空要塞マクロス",
+      "kana": "ちょうじくうようさいまくろす",
+      "aliases": [
+        "マクロス",
+        "マクロスf",
+        "Macross",
+        "劇場版マクロスF"
+      ],
+      "series": [
+        "マクロスF（フロンティア）"
+      ]
+    },
+    {
       "name": "踊る大捜査線",
       "kana": "おどるだいそうさせん",
       "aliases": [
@@ -20832,12 +22980,20 @@
       "series": []
     },
     {
+      "name": "進撃の巨人",
+      "kana": "しんげきのきょじん",
+      "aliases": [],
+      "series": []
+    },
+    {
       "name": "銀魂",
       "kana": "ぎんたま",
       "aliases": [
         "GINTAMA"
       ],
-      "series": []
+      "series": [
+        "劇場版銀魂"
+      ]
     },
     {
       "name": "鋼の錬金術師",
@@ -20848,12 +23004,36 @@
       "series": []
     },
     {
+      "name": "青の祓魔師",
+      "kana": "あおのえくそしすと",
+      "aliases": [
+        "青エク",
+        "あおえく"
+      ],
+      "series": []
+    },
+    {
+      "name": "高橋留美子ワールド",
+      "kana": "たかはしるみこわーるど",
+      "aliases": [
+        "るーみっくわーるど"
+      ],
+      "series": []
+    },
+    {
+      "name": "鬼灯の冷徹",
+      "kana": "ほおずきのれいてつ",
+      "aliases": [],
+      "series": []
+    },
+    {
       "name": "魔法少女まどか☆マギカ",
       "kana": "まほうしょうじょまどかまぎか",
       "aliases": [
         "まどマギ"
       ],
       "series": [
+        "劇場版 魔法少女まどか☆マギカ",
         "キュゥべえ"
       ]
     },
@@ -20861,6 +23041,15 @@
       "name": "魔法少女リリカルなのは",
       "kana": "まほうしょうじょりりかるなのは",
       "aliases": [],
+      "series": []
+    },
+    {
+      "name": "黒子のバスケ",
+      "kana": "くろこのばすけ",
+      "aliases": [
+        "黒バス",
+        "くろばす"
+      ],
       "series": []
     }
   ],
